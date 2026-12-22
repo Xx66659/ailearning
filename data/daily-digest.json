@@ -1,273 +1,644 @@
 {
-  "updatedAt": "2026-12-22T14:30:24.596061+00:00",
-  "mode": "zero-cost-rule",
-  "count": 19,
+  "updatedAt": "2026-12-22T14:56:30.546552+00:00",
+  "mode": "programmatic-analyzer",
+  "count": 20,
   "items": [
+    {
+      "id": "gh-1024554267",
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "title": "NousResearch/hermes-agent",
+      "title_en": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "summary_en": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 275,398 · Fork 63,010 · Issues 58,332 · Python · NOASSERTION",
+        "stack": [
+          "Python",
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic"
+        ],
+        "pros": [
+          "社区验证度极高（★ 275,398 / Fork 63,010），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "提供 Docker 部署说明，环境复现成本较低。",
+          "文档含 7 处代码块，示例代码较完整。"
+        ],
+        "cons": [
+          "未检测到明确宽松开源协议，商用前需核查仓库 LICENSE。",
+          "当前积压 58,332 个 Open Issues，部署或升级时可能遇到边界 Bug。"
+        ],
+        "takeaways": [
+          "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
+          "核心标签：ai, ai-agent, ai-agents, anthropic, chatgpt，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "Hermes Agent ☤\n\n\n  The self-improving AI agent from Nous Research\n\n\n\n  hermesagent.com ·\n  Docs ·\n  Discord ·\n  MIT\n\n\n\n  &nbsp;\n  \n\n\nEnglish · Español · 简体中文 · اردو\n\nHermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.\n\n\nWhat can Hermes do?\n\nUse any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with `hermes model` "
+      }
+    },
+    {
+      "id": "gh-1165277268",
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "title": "Panniantong/Agent-Reach",
+      "title_en": "Panniantong/Agent-Reach",
+      "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "summary_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 122,897 · Fork 11,171 · Issues 244 · Python · MIT",
+        "stack": [
+          "Python",
+          "agent-infrastructure",
+          "ai-agent",
+          "ai-search",
+          "automation"
+        ],
+        "pros": [
+          "社区验证度极高（★ 122,897 / Fork 11,171），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "文档含 4 处代码块，示例代码较完整。"
+        ],
+        "cons": [
+          "暂无明显静态风险，实际落地仍需结合自身成本与部署环境实测。"
+        ],
+        "takeaways": [
+          "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
+          "核心标签：agent-infrastructure, ai-agent, ai-search, automation, bilibili，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "👁️ Agent Reach\n\n\n  让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题\n\n\n\n  免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent\n  用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版（免安装）\n\n\n\n  \n  \n\n\n\n  \n  \n  \n\n\n\n  免费本地安装 · 云端版 · English\n\n\n\n  💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。\n\n\n---\n\n## ❤️赞助商\n\n> 想出现在这里？\n\n\n点击展开\n\n\n\n\nBright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1."
+      }
+    },
+    {
+      "id": "gh-1201476594",
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "title": "career-ops-hq/career-ops",
+      "title_en": "career-ops-hq/career-ops",
+      "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "summary_en": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 90,034 · Fork 16,307 · Issues 753 · JavaScript · MIT",
+        "stack": [
+          "JavaScript",
+          "agent-skills",
+          "ai-agent",
+          "ai-job-search",
+          "ats"
+        ],
+        "pros": [
+          "社区验证度极高（★ 90,034 / Fork 16,307），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "文档含 9 处代码块，示例代码较完整。"
+        ],
+        "cons": [
+          "README 提及 API Key / .env 配置，完整运行可能需要自行准备模型密钥与额度。"
+        ],
+        "takeaways": [
+          "主要语言为 JavaScript，可沿 README 的 npm/pnpm 命令跑通最小 Demo。",
+          "核心标签：agent-skills, ai-agent, ai-job-search, ats, career-ops，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "The open-source AI job search agent.\n\n\n  English |\n  Español |\n  Deutsch |\n  Français |\n  Português (Brasil) |\n  한국어 |\n  日本語 |\n  简体中文 |\n  繁體中文 |\n  Українська |\n  Русский |\n  Polski |\n  Dansk |\n  Norsk (bokmål) |\n  தமிழ் |\n  العربية |\n  हिन्दी |\n  Türkçe |\n  Tiếng Việt |\n  Bahasa Indonesia\n\n\n\nNew in 2.0 · the career-ops Map. Your scan can now search millions of job postings from tens of thousands of companies. Watch it (33&nbsp;s)\n\n\nhttps://github.com/user-attachments/assets/17bd24de-0932-47be-be"
+      }
+    },
+    {
+      "id": "gh-1113573066",
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "title": "hugohe3/ppt-master",
+      "title_en": "hugohe3/ppt-master",
+      "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "summary_en": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 86,256 · Fork 6,640 · Issues 1 · Python · MIT",
+        "stack": [
+          "Python",
+          "ai-agent",
+          "aippt",
+          "office",
+          "powerpoint"
+        ],
+        "pros": [
+          "社区验证度极高（★ 86,256 / Fork 6,640），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "文档含 11 处代码块，示例代码较完整。"
+        ],
+        "cons": [
+          "README 提及 API Key / .env 配置，完整运行可能需要自行准备模型密钥与额度。"
+        ],
+        "takeaways": [
+          "主要语言为 Python，可沿 README 的 pip 命令跑通最小 Demo。",
+          "核心标签：ai-agent, aippt, office, powerpoint, powerpoint-generation，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "# PPT Master — AI generates native PowerPoint from any document\n\n[](https://github.com/hugohe3/ppt-master/releases)\n[](https://opensource.org/licenses/MIT)\n[](https://github.com/hugohe3/ppt-master/stargazers)\n[](https://atomgit.com/hugohe3/ppt-master)\n[](https://www.theagenticleaderboard.com/agent/?q=ppt-master)\n\n\n  \n  \n\n\nEnglish | Simplified Chinese\n\n> [!IMPORTANT]\n> **📢 Upgrade strongly recommended (`v8.x` and later):** As modern models grow steadily stronger in reasoning and visual design, ol"
+      }
+    },
+    {
+      "id": "gh-1010681419",
+      "source": "GitHub",
+      "date": "2026-11-15",
+      "title": "shareAI-lab/learn-claude-code",
+      "title_en": "shareAI-lab/learn-claude-code",
+      "summary": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+      "summary_en": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 81,922 · Fork 13,005 · Issues 127 · Python · MIT",
+        "stack": [
+          "Python",
+          "agent",
+          "agent-development",
+          "ai-agent",
+          "claude"
+        ],
+        "pros": [
+          "社区验证度极高（★ 81,922 / Fork 13,005），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "文档含 12 处代码块，示例代码较完整。"
+        ],
+        "cons": [
+          "README 提及 API Key / .env 配置，完整运行可能需要自行准备模型密钥与额度。"
+        ],
+        "takeaways": [
+          "主要语言为 Python，可沿 README 的 pip 命令跑通最小 Demo。",
+          "核心标签：agent, agent-development, ai-agent, claude, claude-code，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "English | 中文 | 日本語\n\n\n\n# Learn Claude Code -- Harness Engineering for Real Agents\n\n## Agency Comes from the Model. An Agent Product = Model + Harness.\n\nBefore we write any code, one thing needs to be clear.\n\n**Agency -- the capacity to perceive, reason, and act -- comes from model training, not from external code orchestration.** But a working agent product needs both the model and the harness. The model is the driver. The harness is the vehicle. This repository teaches you how to build the vehic"
+      }
+    },
+    {
+      "id": "gh-1131513930",
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "title_en": "ZhuLinsen/daily_stock_analysis",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "summary_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 78,522 · Fork 60,329 · Issues 58 · Python · MIT",
+        "stack": [
+          "Python",
+          "a-stock",
+          "ai-agent",
+          "aigc",
+          "desktop-app"
+        ],
+        "pros": [
+          "社区验证度极高（★ 78,522 / Fork 60,329），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "提供 Docker 部署说明，环境复现成本较低。"
+        ],
+        "cons": [
+          "README 提及 API Key / .env 配置，完整运行可能需要自行准备模型密钥与额度。"
+        ],
+        "takeaways": [
+          "主要语言为 Python，可沿 README 的 pip 命令跑通最小 Demo。",
+          "核心标签：a-stock, ai-agent, aigc, desktop-app, electron，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "# 📈 股票智能分析系统\n\n[](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)\n[](https://arxiv.org/abs/2608.26990)\n[](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)\n[](https://opensource.org/licenses/MIT)\n[](https://www.python.org/downloads/)\n[](https://github.com/features/actions)\n[](https://hub.docker.com/r/zhulinsen/daily_stock_analysis)\n\n\n  &nbsp;\n  \n    \n      \n      \n      \n    \n  \n\n\n> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegra"
+      }
+    },
+    {
+      "id": "gh-107111421",
+      "source": "GitHub",
+      "date": "2026-12-06",
+      "title": "thedaviddias/Front-End-Checklist",
+      "title_en": "thedaviddias/Front-End-Checklist",
+      "summary": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "summary_en": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "url": "https://github.com/thedaviddias/Front-End-Checklist",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 75,067 · Fork 6,776 · Issues 34 · MDX · MIT",
+        "stack": [
+          "MDX",
+          "ai-agent",
+          "ai-agents",
+          "checklist",
+          "css"
+        ],
+        "pros": [
+          "社区验证度极高（★ 75,067 / Fork 6,776），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "近期活跃维护（最近更新：2026-12-06），依赖兼容性风险较低。"
+        ],
+        "cons": [
+          "暂无明显静态风险，实际落地仍需结合自身成本与部署环境实测。"
+        ],
+        "takeaways": [
+          "主要语言为 MDX，可沿 README 的 npm/pnpm 命令跑通最小 Demo。",
+          "核心标签：ai-agent, ai-agents, checklist, css, front-end-developer-tool，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "# Front-End Checklist\n\n**The essential checklist for modern web development, for humans and AI agents**\n\n[](LICENSE)\n[](#backers)\n[](https://opencollective.com/front-end-checklist)\n[](https://www.producthunt.com/products/front-end-checklist)\n[](https://modelcontextprotocol.io)\n\n\n\n---\n\nFront-End Checklist is the open-source front-end quality system for humans and AI agents. It turns front-end best practices into a practical review workflow you can browse on the web, run through with MCP-compatibl"
+      }
+    },
+    {
+      "id": "gh-1432967563",
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "title": "ccch1mneyyy/dsh-Go",
+      "title_en": "ccch1mneyyy/dsh-Go",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 69,937 · Fork 2,638 · Issues 1,971 · Dart · AGPL-3.0",
+        "stack": [
+          "Dart",
+          "ai-agent",
+          "android",
+          "android-app",
+          "coding-agent"
+        ],
+        "pros": [
+          "社区验证度极高（★ 69,937 / Fork 2,638），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。"
+        ],
+        "cons": [
+          "协议为 AGPL-3.0，若闭源商用需注意传染性条款限制。"
+        ],
+        "takeaways": [
+          "主要语言为 Dart，建议先阅读仓库目录结构与核心入口文件。",
+          "核心标签：ai-agent, android, android-app, coding-agent, deepseek，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "English · 简体中文 · 日本語 · Русский · 한국어 · Español\n\n\n\n  \n    \n    \n  \n\n\n\n  A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · Linux (user guide · architecture).\n\n\n\n  \n  \n  \n  \n  \n  \n  \n  \n\n\n\n  \n\n\n\n\n  &emsp;&emsp;\n\n\n\n  Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · Linux x64 AppImage & tar.gz.\n\n\n\n\nDSH and your other agents, in one app\n\n\n  Chat with DSH natively on your phone, or swit"
+      }
+    },
     {
       "id": "hn-51003583",
       "source": "Hacker News",
       "date": "2026-12-22",
+      "title": "The Fusion of LLMs and Formal Methods for Trustworthy AI Agents (2024)",
       "title_en": "The Fusion of LLMs and Formal Methods for Trustworthy AI Agents (2024)",
-      "summary_en": "1 points · 0 comments on HN.",
+      "summary": "1 赞 · 0 讨论",
+      "summary_en": "1 points · 0 comments",
+      "points": 1,
+      "comments": 0,
       "url": "https://arxiv.org/abs/2412.06512",
       "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "The Fusion of LLMs and Formal Methods for Trustworthy AI Agents (2024)",
-      "summary": "1 points · 0 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-22",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "1 points · 0 comments"
+      }
     },
     {
       "id": "hn-50994446",
       "source": "Hacker News",
       "date": "2026-12-21",
+      "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
       "title_en": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-      "summary_en": "2 points · 0 comments on HN.",
+      "summary": "2 赞 · 0 讨论",
+      "summary_en": "2 points · 0 comments",
+      "points": 2,
+      "comments": 0,
       "url": "https://poros-mcp.vercel.app/",
       "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-      "summary": "2 points · 0 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-21",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（2 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "2 points · 0 comments"
+      }
     },
     {
       "id": "hn-50989724",
       "source": "Hacker News",
       "date": "2026-12-21",
+      "title": "Show HN: Artificial Deficiency",
       "title_en": "Show HN: Artificial Deficiency",
-      "summary_en": "2 points · 0 comments on HN.",
+      "summary": "2 赞 · 0 讨论",
+      "summary_en": "2 points · 0 comments",
+      "points": 2,
+      "comments": 0,
       "url": "https://www.artificialdeficiency.com/en",
       "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "Show HN: Artificial Deficiency",
-      "summary": "2 points · 0 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-21",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（2 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "2 points · 0 comments"
+      }
     },
     {
       "id": "hn-50957742",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "title_en": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
-      "summary_en": "1 points · 0 comments on HN.",
-      "url": "https://metarank.co/",
-      "conceptId": "rag",
-      "blueprintId": "news-digest",
       "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
-      "summary": "1 points · 0 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「rag」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "title_en": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
+      "summary": "1 赞 · 0 讨论",
+      "summary_en": "1 points · 0 comments",
+      "points": 1,
+      "comments": 0,
+      "url": "https://metarank.co/",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-18",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "1 points · 0 comments"
+      }
     },
     {
       "id": "hn-50957580",
       "source": "Hacker News",
       "date": "2026-12-18",
+      "title": "As a swe what do you do in a year?",
       "title_en": "As a swe what do you do in a year?",
-      "summary_en": "1 points · 4 comments on HN.",
+      "summary": "1 赞 · 4 讨论",
+      "summary_en": "1 points · 4 comments",
+      "points": 1,
+      "comments": 4,
       "url": "https://news.ycombinator.com/item?id=50957580",
       "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "As a swe what do you do in a year?",
-      "summary": "1 points · 4 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-18",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（1 赞 / 4 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "1 points · 4 comments"
+      }
     },
     {
       "id": "hn-50938698",
       "source": "Hacker News",
       "date": "2026-12-17",
+      "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
       "title_en": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
-      "summary_en": "4 points · 0 comments on HN.",
+      "summary": "4 赞 · 0 讨论",
+      "summary_en": "4 points · 0 comments",
+      "points": 4,
+      "comments": 0,
       "url": "https://dmodel.ai/loopmask/",
       "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
-      "summary": "4 points · 0 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "hn-50936318",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "title_en": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-      "summary_en": "7 points · 2 comments on HN.",
-      "url": "https://github.com/openspans/openspans",
-      "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-      "summary": "7 points · 2 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "hn-50935015",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "title_en": "Show HN: Peak, autoresearch for your pull requests",
-      "summary_en": "7 points · 0 comments on HN.",
-      "url": "https://peak.unfoldml.com/",
-      "conceptId": "rag",
-      "blueprintId": "news-digest",
-      "title": "Show HN: Peak, autoresearch for your pull requests",
-      "summary": "7 points · 0 comments on HN.",
-      "plainExplain": "来源：Hacker News，已自动归类至「rag」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-17",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（4 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "4 points · 0 comments"
+      }
     },
     {
       "id": "hf-2612.33998",
       "source": "HF Daily Papers",
       "date": "2026-12-20",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
       "title_en": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "summary_en": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliab",
+      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the sur",
+      "summary_en": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the sur",
       "url": "https://huggingface.co/papers/2612.33998",
       "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliab",
-      "plainExplain": "来源：HF Daily Papers，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-20",
+        "stack": [
+          "AGENT",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the sur"
+      }
     },
     {
       "id": "hf-2612.29217",
       "source": "HF Daily Papers",
       "date": "2026-12-16",
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
       "title_en": "Large language models tailor political information to users' stated and inferred beliefs",
-      "summary_en": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions con",
+      "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each",
+      "summary_en": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each",
       "url": "https://huggingface.co/papers/2612.29217",
       "conceptId": "rag",
-      "blueprintId": "news-digest",
-      "title": "Large language models tailor political information to users' stated and inferred beliefs",
-      "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions con",
-      "plainExplain": "来源：HF Daily Papers，已自动归类至「rag」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-16",
+        "stack": [
+          "RAG",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
+        ],
+        "readmeExcerpt": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each"
+      }
     },
     {
       "id": "hf-2612.30011",
       "source": "HF Daily Papers",
       "date": "2026-12-17",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
       "title_en": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-      "summary_en": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs fo",
+      "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation dif",
+      "summary_en": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation dif",
       "url": "https://huggingface.co/papers/2612.30011",
       "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-      "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs fo",
-      "plainExplain": "来源：HF Daily Papers，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-17",
+        "stack": [
+          "MODEL",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation dif"
+      }
     },
     {
       "id": "hf-2612.33656",
       "source": "HF Daily Papers",
       "date": "2026-12-19",
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
       "title_en": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "summary_en": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, maki",
+      "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and d",
+      "summary_en": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and d",
       "url": "https://huggingface.co/papers/2612.33656",
       "conceptId": "rag",
-      "blueprintId": "news-digest",
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, maki",
-      "plainExplain": "来源：HF Daily Papers，已自动归类至「rag」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-19",
+        "stack": [
+          "RAG",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
+        ],
+        "readmeExcerpt": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and d"
+      }
     },
     {
       "id": "hf-2612.31817",
       "source": "HF Daily Papers",
       "date": "2026-12-18",
+      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
       "title_en": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "summary_en": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free wei",
+      "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activation",
+      "summary_en": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activation",
       "url": "https://huggingface.co/papers/2612.31817",
       "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free wei",
-      "plainExplain": "来源：HF Daily Papers，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-18",
+        "stack": [
+          "AGENT",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activation"
+      }
     },
     {
-      "id": "hf-2612.35160",
-      "source": "HF Daily Papers",
-      "date": "2026-12-20",
-      "title_en": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "summary_en": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated ac",
-      "url": "https://huggingface.co/papers/2612.35160",
-      "conceptId": "rag",
-      "blueprintId": "news-digest",
-      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "summary": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated ac",
-      "plainExplain": "来源：HF Daily Papers，已自动归类至「rag」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "arxiv-6881259320006853374",
+      "id": "arxiv-980483726057403977",
       "source": "arXiv cs.AI",
       "date": "2026-12-22",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
       "title_en": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "summary_en": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental s",
+      "summary": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, howev",
+      "summary_en": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, howev",
       "url": "https://arxiv.org/abs/2612.31364",
       "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "summary": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental s",
-      "plainExplain": "来源：arXiv cs.AI，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "arxiv-6184175534519096144",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-22",
-      "title_en": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "summary_en": "arXiv:2612.31382v1 Announce Type: new \nAbstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisi",
-      "url": "https://arxiv.org/abs/2612.31382",
-      "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "summary": "arXiv:2612.31382v1 Announce Type: new \nAbstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisi",
-      "plainExplain": "来源：arXiv cs.AI，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "arxiv-5389219682672793003",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-22",
-      "title_en": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "summary_en": "arXiv:2612.31455v1 Announce Type: new \nAbstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifi",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "conceptId": "agent",
-      "blueprintId": "competitor-analyzer",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "summary": "arXiv:2612.31455v1 Announce Type: new \nAbstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifi",
-      "plainExplain": "来源：arXiv cs.AI，已自动归类至「agent」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "arxiv-1590303884639995980",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-22",
-      "title_en": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "summary_en": "arXiv:2612.31466v1 Announce Type: new \nAbstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curat",
-      "url": "https://arxiv.org/abs/2612.31466",
-      "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "summary": "arXiv:2612.31466v1 Announce Type: new \nAbstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curat",
-      "plainExplain": "来源：arXiv cs.AI，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
-    },
-    {
-      "id": "arxiv-2327021531525799546",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-22",
-      "title_en": "Directed open-endedness: a framework for inhabitable stories",
-      "summary_en": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contra",
-      "url": "https://arxiv.org/abs/2612.31511",
-      "conceptId": "model",
-      "blueprintId": "news-digest",
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "summary": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contra",
-      "plainExplain": "来源：arXiv cs.AI，已自动归类至「model」学习轨道。",
-      "pmInsight": "拆解该项目的输入、处理步骤与输出格式，即可在工坊中快速复现轻量原型。"
+      "analysis": {
+        "metrics": "arXiv cs.AI · 主题：MODEL · 2026-12-22",
+        "stack": [
+          "MODEL",
+          "arXiv cs.AI"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, howev"
+      }
     }
   ]
 }
