@@ -1,0 +1,2384 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Learning Hub · 极简闭环版</title>
+  <style>
+    :root {
+      /* Palette */
+      --ink: #1c1d1b;
+      --ink-soft: #484a45;
+      --muted: #767872;
+      --line: #e4e5e0;
+      --line-strong: #c9cbc4;
+      --wash: #f6f6f3;
+      --paper: #ffffff;
+      --accent: #ae351f;
+      --accent-soft: #fbf2f0;
+      --learn: #176952;
+      --learn-soft: #eff6f2;
+      --build: #b45309;
+      --build-soft: #fdf6ec;
+
+      /* 13-Step Spacing Scale (strictly 8px grid) */
+      --sp-0: 0px;
+      --sp-1: 8px;
+      --sp-2: 16px;
+      --sp-3: 24px;
+      --sp-4: 32px;
+      --sp-5: 40px;
+      --sp-6: 48px;
+      --sp-7: 56px;
+      --sp-8: 64px;
+      --sp-9: 72px;
+      --sp-10: 80px;
+      --sp-11: 96px;
+      --sp-12: 128px;
+
+      /* 6-Level Radius Scale */
+      --r-0: 0px;
+      --r-1: 4px;
+      --r-2: 8px;
+      --r-3: 12px;
+      --r-4: 16px;
+      --r-5: 9999px;
+
+      /* Max 2 Shadow Levels (Cards use 1px border only, zero shadow) */
+      --shadow-1: 0 4px 16px rgba(28, 29, 27, 0.08);
+      --shadow-2: 0 16px 40px rgba(28, 29, 27, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: var(--sp-0);
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.75 "Inter", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    h1, h2, h3, h4, p { margin: var(--sp-0); }
+
+    /* Strict Line-Length Cap (~30-38 CJK chars / ~65 Latin chars) */
+    .prose { max-width: 36em; }
+
+    /* Strong H1 vs H2 Visual Hierarchy */
+    h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      color: var(--ink-soft);
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Top Bar (Minimal, 64px height, 3 merged nav items + icon settings) */
+    .topbar {
+      position: sticky;
+      top: var(--sp-0);
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+      min-height: var(--sp-8);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-2);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-1);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      background: transparent;
+      border: 0;
+      padding: var(--sp-1) var(--sp-0);
+      min-height: var(--sp-5);
+    }
+    .brand:hover { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-1);
+    }
+    .nav-btn {
+      background: transparent;
+      border: 0;
+      border-radius: var(--r-2);
+      padding: var(--sp-1) var(--sp-2);
+      min-height: var(--sp-5);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.16s ease, background-color 0.16s ease;
+    }
+    .nav-btn:hover { color: var(--ink); background: var(--wash); }
+    .nav-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+      font-weight: 600;
+    }
+
+    .icon-btn {
+      width: var(--sp-5);
+      height: var(--sp-5);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--r-2);
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      transition: color 0.16s ease, background-color 0.16s ease;
+    }
+    .icon-btn:hover { background: var(--wash); color: var(--ink); }
+    .icon-btn.has-key { color: var(--learn); }
+
+    /* Info Icon + Accessible Tooltip */
+    .info-tip {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .info-trigger {
+      width: var(--sp-3);
+      height: var(--sp-3);
+      border-radius: var(--r-5);
+      border: 0;
+      background: var(--wash);
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--sp-0);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .info-trigger:hover, .info-trigger:focus-visible {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .tooltip-bubble {
+      position: absolute;
+      bottom: calc(100% + var(--sp-1));
+      left: 50%;
+      transform: translateX(-50%);
+      width: max-content;
+      max-width: 240px;
+      padding: var(--sp-1) var(--sp-2);
+      border-radius: var(--r-2);
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.5;
+      box-shadow: var(--shadow-1);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+      z-index: 50;
+    }
+    .info-tip:hover .tooltip-bubble,
+    .info-tip:focus-within .tooltip-bubble {
+      opacity: 1;
+    }
+
+    /* Main Layout (Generous breathing room) */
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+      padding: var(--sp-6) var(--sp-0) var(--sp-11);
+    }
+
+    /* Buttons (Borderless quiet or clean single-border, 40px/48px height) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-1);
+      min-height: var(--sp-5);
+      padding: var(--sp-1) var(--sp-2);
+      border-radius: var(--r-2);
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .btn:hover { background: var(--wash); border-color: var(--ink); }
+    .btn-primary {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+    .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+    .btn-accent {
+      background: var(--accent);
+      color: var(--paper);
+      border-color: var(--accent);
+    }
+    .btn-accent:hover { background: #8f2a18; border-color: #8f2a18; color: var(--paper); }
+    .btn-learn {
+      background: var(--learn);
+      color: var(--paper);
+      border-color: var(--learn);
+    }
+    .btn-learn:hover { background: #11523f; border-color: #11523f; color: var(--paper); }
+    .btn-build {
+      background: var(--build);
+      color: var(--paper);
+      border-color: var(--build);
+    }
+    .btn-build:hover { background: #92400e; border-color: #92400e; color: var(--paper); }
+    .btn-danger {
+      background: var(--accent);
+      color: var(--paper);
+      border-color: var(--accent);
+    }
+    .btn-ghost {
+      border-color: transparent;
+      background: transparent;
+      color: var(--muted);
+    }
+    .btn-ghost:hover {
+      border-color: transparent;
+      background: var(--wash);
+      color: var(--ink);
+    }
+
+    /* Home: Clean Editorial Hero + 3 Cards */
+    .hero {
+      padding: var(--sp-6) var(--sp-0) var(--sp-8);
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: var(--sp-6);
+      align-items: end;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero-sub {
+      margin-top: var(--sp-2);
+      font-size: 16px;
+      color: var(--muted);
+    }
+    .hero-actions {
+      margin-top: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      flex-wrap: wrap;
+    }
+
+    /* Minimal Progress Strip (Wash surface, ZERO borders, ZERO shadows) */
+    .progress-box {
+      background: var(--wash);
+      border-radius: var(--r-4);
+      padding: var(--sp-3);
+      display: grid;
+      gap: var(--sp-1);
+    }
+    .progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: var(--sp-1) var(--sp-2);
+      border-radius: var(--r-2);
+      background: transparent;
+      border: 0;
+      width: 100%;
+      text-align: left;
+      transition: background-color 0.15s ease;
+    }
+    .progress-row:hover { background: var(--paper); }
+    .progress-row span { font-size: 14px; font-weight: 500; color: var(--ink); }
+    .progress-row b { font-size: 14px; font-weight: 700; color: var(--accent); }
+
+    /* Cards: STRICTLY 1px border, ZERO box-shadow */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--sp-3);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: var(--sp-3);
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--r-3);
+      padding: var(--sp-3);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-2);
+      transition: border-color 0.16s ease;
+    }
+    .card:hover { border-color: var(--ink-soft); }
+
+    .pillar-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--r-4);
+      padding: var(--sp-0);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      transition: border-color 0.16s ease;
+    }
+    .pillar-card:hover { border-color: var(--ink); }
+    .pillar-plate {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      background: var(--wash);
+    }
+    .pillar-body {
+      padding: var(--sp-3);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-1);
+    }
+    .pillar-step {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .pillar-body h2 { color: var(--ink); font-size: 20px; font-weight: 700; }
+
+    /* Page Header */
+    .page-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--sp-3);
+      flex-wrap: wrap;
+      margin-bottom: var(--sp-4);
+    }
+    .page-head-title {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-2);
+    }
+
+    /* Unified Single-Row Control Bar (Merged Tabs + Search + Action) */
+    .control-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-2);
+      flex-wrap: wrap;
+      margin-bottom: var(--sp-4);
+      padding-bottom: var(--sp-2);
+      border-bottom: 1px solid var(--line);
+    }
+    .seg-group {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-1);
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      min-height: var(--sp-5);
+      padding: var(--sp-1) var(--sp-2);
+      border-radius: var(--r-5);
+      border: 0;
+      background: var(--wash);
+      color: var(--ink-soft);
+      font-size: 14px;
+      font-weight: 500;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .seg-btn:hover { color: var(--ink); }
+    .seg-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+      font-weight: 600;
+    }
+    .control-right {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-1);
+      flex-wrap: wrap;
+    }
+    .search-input {
+      width: 224px;
+      min-height: var(--sp-5);
+      padding: var(--sp-1) var(--sp-2);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--r-2);
+      background: var(--paper);
+      font-size: 14px;
+    }
+    .select-input {
+      min-height: var(--sp-5);
+      padding: var(--sp-1) var(--sp-2);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--r-2);
+      background: var(--paper);
+      font-size: 14px;
+    }
+
+    /* Card internals (No nested borders, clean typography) */
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-1);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .tag-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-1);
+      color: var(--ink-soft);
+    }
+    .tag-dot::before {
+      content: "";
+      width: var(--sp-1);
+      height: var(--sp-1);
+      border-radius: var(--r-5);
+      background: var(--accent);
+    }
+    .tag-dot.learn::before { background: var(--learn); }
+    .tag-dot.build::before { background: var(--build); }
+
+    .card-text {
+      font-size: 14px;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-1);
+      margin-top: var(--sp-1);
+    }
+
+    /* Learn Layout (2-Column, borderless wash sidebar) */
+    .learn-layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: var(--sp-6);
+      align-items: start;
+    }
+    .track-nav {
+      display: grid;
+      gap: var(--sp-1);
+      position: sticky;
+      top: var(--sp-10);
+    }
+    .track-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-1);
+      width: 100%;
+      min-height: var(--sp-6);
+      padding: var(--sp-1) var(--sp-2);
+      border-radius: var(--r-2);
+      border: 0;
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 14px;
+      font-weight: 500;
+      text-align: left;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .track-btn:hover { background: var(--wash); color: var(--ink); }
+    .track-btn.active {
+      background: var(--learn-soft);
+      color: var(--learn);
+      font-weight: 700;
+    }
+
+    .learn-body {
+      display: grid;
+      gap: var(--sp-5);
+    }
+    .block-wash {
+      background: var(--wash);
+      border-radius: var(--r-3);
+      padding: var(--sp-3);
+    }
+    .block-learn {
+      background: var(--learn-soft);
+      border-radius: var(--r-3);
+      padding: var(--sp-3);
+    }
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-2);
+    }
+    .code-box {
+      margin-top: var(--sp-1);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      color: var(--ink);
+    }
+
+    /* Quiz Choices */
+    .choice-list {
+      display: grid;
+      gap: var(--sp-1);
+      margin-top: var(--sp-2);
+      max-width: 38em;
+    }
+    .choice-btn {
+      width: 100%;
+      min-height: var(--sp-6);
+      padding: var(--sp-1) var(--sp-2);
+      text-align: left;
+      border-radius: var(--r-2);
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+      font-size: 14px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .choice-btn:hover:not(:disabled) { border-color: var(--ink); background: var(--wash); }
+    .choice-btn.correct { border-color: var(--learn); background: var(--learn-soft); color: var(--learn); font-weight: 600; }
+    .choice-btn.wrong { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+
+    /* Cost Simulator */
+    .sim-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--sp-2);
+      margin-top: var(--sp-3);
+    }
+    .sim-stat {
+      background: var(--paper);
+      border-radius: var(--r-2);
+      padding: var(--sp-2);
+    }
+    .sim-stat small { display: block; font-size: 12px; color: var(--muted); }
+    .sim-stat strong { font-size: 20px; color: var(--learn); }
+
+    /* Studio Split Layout */
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-5);
+      align-items: start;
+    }
+    .form-stack {
+      display: grid;
+      gap: var(--sp-2);
+    }
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      margin-bottom: var(--sp-1);
+    }
+    .field input, .field textarea, .field select {
+      width: 100%;
+      min-height: var(--sp-5);
+      padding: var(--sp-1) var(--sp-2);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--r-2);
+      background: var(--paper);
+      font-size: 14px;
+    }
+    .field textarea { min-height: var(--sp-10); resize: vertical; }
+
+    .step-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--sp-1);
+    }
+    .chip {
+      min-height: var(--sp-4);
+      padding: 4px var(--sp-2);
+      border-radius: var(--r-5);
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+      font-size: 13px;
+      color: var(--ink-soft);
+      transition: all 0.15s ease;
+    }
+    .chip.on {
+      border-color: var(--build);
+      background: var(--build-soft);
+      color: var(--build);
+      font-weight: 600;
+    }
+
+    /* Preview Panel (Wash background, no outer border, clean separation) */
+    .preview-panel {
+      position: sticky;
+      top: var(--sp-10);
+      background: var(--wash);
+      border-radius: var(--r-4);
+      padding: var(--sp-4);
+      display: grid;
+      gap: var(--sp-2);
+    }
+    .output-box {
+      background: var(--paper);
+      border-radius: var(--r-2);
+      padding: var(--sp-2);
+      min-height: var(--sp-12);
+      max-height: 360px;
+      overflow-y: auto;
+      font-size: 14px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: var(--ink);
+    }
+
+    /* Modal (Shadow Level 2 only) */
+    .modal-backdrop {
+      position: fixed;
+      inset: var(--sp-0);
+      background: rgba(28, 29, 27, 0.44);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: var(--sp-2);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--paper);
+      border-radius: var(--r-4);
+      width: min(640px, 100%);
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: var(--sp-4);
+      box-shadow: var(--shadow-2);
+      display: grid;
+      gap: var(--sp-3);
+    }
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--sp-2);
+    }
+    .danger-note {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: var(--sp-2);
+      border-radius: var(--r-2);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* Toast (Shadow Level 1) */
+    .toast {
+      position: fixed;
+      bottom: var(--sp-3);
+      left: 50%;
+      transform: translateX(-50%) translateY(var(--sp-2));
+      background: var(--ink);
+      color: var(--paper);
+      padding: var(--sp-1) var(--sp-3);
+      border-radius: var(--r-2);
+      font-size: 14px;
+      box-shadow: var(--shadow-1);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding: var(--sp-4) var(--sp-0) var(--sp-6); }
+      .grid-3 { grid-template-columns: 1fr; }
+      .learn-layout { grid-template-columns: 1fr; }
+      .track-nav { position: static; grid-template-columns: repeat(2, 1fr); }
+      .studio-grid { grid-template-columns: 1fr; }
+      .preview-panel { position: static; }
+      .compare-grid { grid-template-columns: 1fr; }
+      .sim-metrics { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .search-input { width: 100%; }
+      .track-nav { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="brandBtn" type="button" aria-label="返回首页">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 36 36">
+          <path d="M0 32 12 4h6L6 32zm10 0L22 4h6L16 32Z" fill="#1c1d1b"/>
+          <circle cx="28" cy="25" r="7" fill="#ae351f"/>
+        </svg>
+        AI Learning Hub
+      </button>
+
+      <nav class="nav-links" aria-label="主导航">
+        <button class="nav-btn" data-nav="explore" type="button">资讯</button>
+        <button class="nav-btn" data-nav="learn" type="button">学习</button>
+        <button class="nav-btn" data-nav="studio" type="button">工坊</button>
+      </nav>
+
+      <button class="icon-btn" id="openSettingsBtn" type="button" aria-label="数据源与模型设置" title="数据源与模型设置">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container" id="appRoot"></main>
+
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-box" id="modalContent"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const CURATED_NEWS = [
+      {
+        id: 'cur-qwen4',
+        source: '中文精选',
+        date: '2026-12-19',
+        title: '开源 MoE 模型支持百万上下文，个人搭建 AI 工具门槛大降',
+        summary: '开放权重与稀疏激活架构降低推理成本，轻量模型配合清晰提示词即可稳定完成摘要与提取。',
+        plainExplain: '开放权重模型允许自由下载或低价调用；稀疏激活每次只唤醒少量参数，兼顾速度与成本。',
+        pmInsight: '80% 的摘要、分类任务不必迷信昂贵旗舰模型，先用清晰结构跑通最小场景。',
+        url: 'https://huggingface.co/models',
+        conceptId: 'model',
+        blueprintId: 'news-digest'
+      },
+      {
+        id: 'cur-adobe-agent',
+        source: '中文精选',
+        date: '2026-12-18',
+        title: 'Adobe 揭示 AI 购物助手下单障碍：非结构化页面让 Agent 难以读取',
+        summary: '图片价格与散落库存导致智能体解析失败，结构化字段决定 Agent 成功率。',
+        plainExplain: 'Agent 依赖“感知→规划→调用→校验”循环，输入数据不规范就会在第一步卡壳。',
+        pmInsight: '先把非结构化输入转成固定字段，再交给 AI 处理，稳定性立刻提升。',
+        url: 'https://business.adobe.com/',
+        conceptId: 'agent',
+        blueprintId: 'competitor-analyzer'
+      },
+      {
+        id: 'cur-claude-voice',
+        source: '中文精选',
+        date: '2026-12-16',
+        title: '语音输入嵌入办公窗口：消除跨应用复制粘贴的效率断层',
+        summary: '把转写、润色与草稿留在同一工作流内，用户只需确认最终发送。',
+        plainExplain: '把高频场景固化成带输入栏的微型工具，比每次面对空白对话框更易用。',
+        pmInsight: '封装固定背景与格式，只向用户暴露 1~2 个必填项。',
+        url: 'https://www.anthropic.com/',
+        conceptId: 'prompt',
+        blueprintId: 'support-helper'
+      },
+      {
+        id: 'cur-rag-eval',
+        source: '中文精选',
+        date: '2026-12-15',
+        title: 'RAG 防幻觉实践：先注入参考资料并强制标注依据',
+        summary: '让模型基于给定片段“开卷作答”，未提及内容明确拒答，比微调更适合新手。',
+        plainExplain: '微调像闭卷背书，RAG 像开卷翻书，资料随时可换且成本极低。',
+        pmInsight: '涉及业务规则或个人笔记的工具，必须显式写明拒答边界。',
+        url: 'https://arxiv.org/list/cs.CL/recent',
+        conceptId: 'rag',
+        blueprintId: 'news-digest'
+      }
+    ];
+
+    const LEARNING_TRACKS = [
+      {
+        id: 'agent',
+        title: 'Agent 工作流',
+        concept: '给大模型套上“拆解步骤 → 调用工具 → 校验结果”的执行循环，而不是一次性对话。',
+        caseTitle: '案例：竞品调研 Agent',
+        caseBody: '按“锁定维度 → 拉取公开页 → 缺项标[待核实] → 输出表格”四步运行，杜绝凭空捏造。',
+        badExample: '帮我调研市面上最好的 AI 笔记软件，写份报告。',
+        goodExample: '【角色】AI 产品经理\n【步骤】1. 拆定价/卖点/门槛\n2. 缺数据标[待核实]\n3. 输出对比表 + 1条建议',
+        quiz: {
+          q: '竞品调研 Agent 遇到官网未披露价格时，最合理的规则是？',
+          options: [
+            '按行业均值估算一个数字填满表格',
+            '显式标注「待核实」，区分事实与推论',
+            '直接终止任务并报错'
+          ],
+          answer: 1,
+          explain: '显式标出缺失项可避免静默幻觉，保证产出可信。'
+        },
+        blueprintId: 'competitor-analyzer',
+        hasSimulator: true
+      },
+      {
+        id: 'prompt',
+        title: 'Prompt 积木化',
+        concept: '将模糊需求拆成“角色、输入、步骤、格式、约束”五块积木，固化规则、只留可变填空。',
+        caseTitle: '案例：高频客服话术工具',
+        caseBody: '后台锁定安抚节奏与补偿上限，前台只留“客户原话”与“可用方案”两个输入框。',
+        badExample: '回复这个生气客户，不能退款但态度好点。',
+        goodExample: '【角色】客服主管\n【步骤】1.共情 2.说明进展 3.给替代方案\n【约束】120字内，禁官腔',
+        quiz: {
+          q: '为什么表单式微工具比直接聊天更稳定？',
+          options: [
+            '固化了角色、步骤与格式，减少临场发挥波动',
+            '会自动切换成更贵的旗舰模型',
+            '不需要任何提示词逻辑'
+          ],
+          answer: 0,
+          explain: '结构固化是把一次性技巧升级为可复用产品的关键。'
+        },
+        blueprintId: 'support-helper',
+        hasSimulator: false
+      },
+      {
+        id: 'model',
+        title: '模型与实时数据源',
+        concept: '将“数据采集”与“AI 加工”解耦：免费公开 API 负责实时拉取，大模型仅按需介入。',
+        caseTitle: '案例：零成本开源资讯引擎',
+        caseBody: '直连 Hacker News、GitHub 公共 API 获取实时 JSON，规则自动分类，支持可选 BYOK。',
+        badExample: '把新闻写死在 HTML 里，或强依赖付费账号手动复制。',
+        goodExample: '【采集】HN / GitHub 公共 API\n【分类】关键词自动映射轨道\n【增强】可选填自有 Key',
+        quiz: {
+          q: '不接入付费 ChatGPT 时，如何让资讯看板保持实时？',
+          options: [
+            '只能人工每天手动改源码',
+            '解耦采集与加工：用免费公开 API 实时拉取 + 可选 BYOK',
+            '前端随机生成模拟标题'
+          ],
+          answer: 1,
+          explain: '公开数据源免费开放，解耦后无 Key 也能实时运行。'
+        },
+        blueprintId: 'news-digest',
+        hasSimulator: false
+      },
+      {
+        id: 'rag',
+        title: 'RAG 与防幻觉',
+        concept: '先将参考正文注入上下文，再要求严格依据材料作答并标注出处，未提及则拒答。',
+        caseTitle: '案例：文档速读问答卡',
+        caseBody: '无需复杂向量库，两个输入框（参考资料 + 问题）配合拒答约束即可落地。',
+        badExample: '不给内部文档，直接问 AI 某条退款政策。',
+        goodExample: '【约束】仅据<参考资料>作答。\n未提及则回复“资料未包含”，严禁补充。\n结论后标[依据]。',
+        quiz: {
+          q: '轻量级知识问答工具防幻觉最直接有效的方法是？',
+          options: [
+            '调高 Temperature 参数增强发散',
+            '注入参考原文并明确规定未提及则拒答',
+            '要求模型输出更长字数'
+          ],
+          answer: 1,
+          explain: '明确上下文依据 + 拒答规则是降低幻觉性价比最高的手段。'
+        },
+        blueprintId: 'news-digest',
+        hasSimulator: false
+      }
+    ];
+
+    const BLUEPRINTS = {
+      'news-digest': {
+        id: 'news-digest',
+        name: 'AI 资讯速读器',
+        targetUser: 'AI 新手 / 产品经理',
+        role: '擅长大白话解读技术的 AI 科普编辑',
+        inputLabel: '资讯标题或正文片段',
+        inputPlaceholder: '粘贴一段 AI 新闻...',
+        sampleInput: '开源 35B MoE 模型发布，每次仅激活 3B 参数，支持百万上下文并采用 Apache 2.0 协议。',
+        extraLabel: '关注视角（可选）',
+        extraPlaceholder: '例如：个人开发者机会',
+        sampleExtra: '个人做小工具有什么低成本机会？',
+        steps: ['提炼一句话核心变化', '用生活类比解释术语', '给出 1 个微产品点子', '列出潜在限制'],
+        format: '结构化解读卡片',
+        constraints: '避免堆砌缩写；信息不足处标[待核实]，禁止编造。'
+      },
+      'competitor-analyzer': {
+        id: 'competitor-analyzer',
+        name: '竞品拆解助手',
+        targetUser: '准备立项或做作品集的同学',
+        role: '严谨的 AI 产品策略顾问',
+        inputLabel: '对比产品或场景',
+        inputPlaceholder: '输入要拆解的产品...',
+        sampleInput: '面向研究生的 AI 文献综述助手：对比传统搜索与 Agent 自动总结。',
+        extraLabel: '评估维度',
+        extraPlaceholder: '例如：门槛、防幻觉、MVP',
+        sampleExtra: '上手门槛、防幻觉机制、7天 MVP 切入点',
+        steps: ['拆解核心痛点', '列出差异化对比', '标出待核实信息', '给出 7 天 MVP 建议'],
+        format: '对比表格 + 建议',
+        constraints: '区分事实与推论；缺失数据统一标[待核实]。'
+      },
+      'support-helper': {
+        id: 'support-helper',
+        name: '高情商客服话术器',
+        targetUser: '电商运营 / 客服 / 职场沟通',
+        role: '高情商且严谨的客户沟通专家',
+        inputLabel: '客户原始消息',
+        inputPlaceholder: '粘贴客户反馈...',
+        sampleInput: '预售商品晚了2天发货，客户情绪激动要求差评退款。',
+        extraLabel: '可用补偿方案',
+        extraPlaceholder: '例如：今日必发 + 20元券',
+        sampleExtra: '今日下午发出，最多补发 20 元无门槛券。',
+        steps: ['第一时间共情', '说明当前进展', '给出二选一补偿', '自检语气去官腔'],
+        format: '可直接发送的话术',
+        constraints: '不超补偿上限，150 字以内。'
+      },
+      'custom': {
+        id: 'custom',
+        name: '我的 AI 小工具',
+        targetUser: '明确一个具体人群',
+        role: '专业耐心的领域助手',
+        inputLabel: '核心输入',
+        inputPlaceholder: '输入测试内容...',
+        sampleInput: '帮健身新手制定每周 3 次居家无器械训练计划。',
+        extraLabel: '补充条件（可选）',
+        extraPlaceholder: '例如：20分钟内、护膝',
+        sampleExtra: '每次 20 分钟内，保护膝盖',
+        steps: ['理解目标与限制', '拆解可执行方案', '给出第一步动作'],
+        format: '分步执行清单',
+        constraints: '语言具体，避免空泛建议。'
+      }
+    };
+
+    const ALL_STEPS_POOL = [
+      '提炼一句话核心变化', '用生活类比解释术语', '拆解核心痛点',
+      '列出差异化对比', '标出待核实信息', '第一时间共情',
+      '说明当前进展', '给出 1 个微产品点子', '给出 7 天 MVP 建议',
+      '给出二选一补偿', '列出潜在限制', '理解目标与限制',
+      '拆解可执行方案', '给出第一步动作', '自检语气去官腔'
+    ];
+
+    const STORAGE_KEY = 'ai_learning_hub_v2_minimal';
+    const DEFAULT_STATE = {
+      nav: 'home',
+      exploreTab: 'hn',
+      exploreSearch: '',
+      exploreConcept: 'all',
+      learnTrack: 'agent',
+      quizAnswers: {},
+      passedTracks: [],
+      readNewsIds: [],
+      bookmarks: [],
+      studioTab: 'idea',
+      ideaInput: '',
+      ideaKeywords: '',
+      builder: { ...BLUEPRINTS['news-digest'] },
+      testInput: BLUEPRINTS['news-digest'].sampleInput,
+      testExtra: BLUEPRINTS['news-digest'].sampleExtra,
+      lastRunOutput: '',
+      portfolio: [
+        {
+          id: 'demo-work-1',
+          name: '示例：AI 资讯速读器',
+          targetUser: BLUEPRINTS['news-digest'].targetUser,
+          role: BLUEPRINTS['news-digest'].role,
+          inputLabel: BLUEPRINTS['news-digest'].inputLabel,
+          inputPlaceholder: BLUEPRINTS['news-digest'].inputPlaceholder,
+          extraLabel: BLUEPRINTS['news-digest'].extraLabel,
+          extraPlaceholder: BLUEPRINTS['news-digest'].extraPlaceholder,
+          steps: [...BLUEPRINTS['news-digest'].steps],
+          format: BLUEPRINTS['news-digest'].format,
+          constraints: BLUEPRINTS['news-digest'].constraints,
+          createdAt: '预置'
+        }
+      ],
+      simVolume: 1000,
+      simAiRate: 65,
+      byok: {
+        endpoint: 'https://api.openai.com/v1/chat/completions',
+        model: 'gpt-4o-mini',
+        apiKey: '',
+        digestUrl: ''
+      }
+    };
+
+    let state = loadState();
+    let liveCache = {
+      hn: { items: [], loading: false, error: '', updatedAt: '' },
+      github: { items: [], loading: false, error: '', updatedAt: '' },
+      custom: { items: [], loading: false, error: '', updatedAt: '' }
+    };
+    let ideaCache = { items: [], loading: false, error: '', query: '' };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        const parsed = JSON.parse(raw);
+        return {
+          ...JSON.parse(JSON.stringify(DEFAULT_STATE)),
+          ...parsed,
+          builder: { ...DEFAULT_STATE.builder, ...(parsed.builder || {}) },
+          byok: { ...DEFAULT_STATE.byok, ...(parsed.byok || {}) }
+        };
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyText(text, okMsg = '已复制') {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(okMsg)).catch(() => fallbackCopy(text, okMsg));
+      } else {
+        fallbackCopy(text, okMsg);
+      }
+    }
+
+    function fallbackCopy(text, okMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(okMsg); } catch (e) { showToast('复制失败'); }
+      document.body.removeChild(ta);
+    }
+
+    function infoTooltip(tipText, ariaLabel = '说明') {
+      return `<span class="info-tip">
+        <button class="info-trigger" type="button" aria-label="${esc(ariaLabel)}">i</button>
+        <span class="tooltip-bubble" role="tooltip">${esc(tipText)}</span>
+      </span>`;
+    }
+
+    function classifyConcept(text) {
+      const s = (text || '').toLowerCase();
+      if (/agent|workflow|mcp|autonomous|tool|claude code|cursor|crew|langgraph|智能体/.test(s)) return 'agent';
+      if (/rag|vector|retriev|embed|eval|hallucinat|knowledge|search|检索|知识库/.test(s)) return 'rag';
+      if (/prompt|system prompt|cot|chat|voice|copy|writing|提示词|写作/.test(s)) return 'prompt';
+      return 'model';
+    }
+
+    function conceptMeta(conceptId) {
+      const map = {
+        agent: { label: 'Agent', cls: '', blueprintId: 'competitor-analyzer' },
+        prompt: { label: 'Prompt', cls: 'build', blueprintId: 'support-helper' },
+        model: { label: '模型', cls: 'learn', blueprintId: 'news-digest' },
+        rag: { label: 'RAG', cls: 'learn', blueprintId: 'news-digest' }
+      };
+      return map[conceptId] || map.model;
+    }
+
+    function isBookmarked(id) {
+      return state.bookmarks.some(b => b.id === id);
+    }
+
+    function toggleBookmark(item) {
+      const idx = state.bookmarks.findIndex(b => b.id === item.id);
+      if (idx >= 0) {
+        state.bookmarks.splice(idx, 1);
+        showToast('已取消收藏');
+      } else {
+        state.bookmarks.unshift({
+          id: item.id,
+          title: item.title,
+          summary: item.summary || '',
+          source: item.source || 'AI Learning Hub',
+          date: item.date || '',
+          conceptId: item.conceptId || 'model',
+          blueprintId: item.blueprintId || conceptMeta(item.conceptId).blueprintId,
+          plainExplain: item.plainExplain || '',
+          pmInsight: item.pmInsight || '',
+          url: item.url || ''
+        });
+        showToast('已收藏');
+      }
+      saveState();
+      render();
+    }
+
+
+    const IDEA_DICT = [
+      [/文献|论文|科研|学术|综述|arxiv/i, 'arxiv paper literature review ai'],
+      [/客服|工单|售后|对话|问答/i, 'customer support chatbot rag agent'],
+      [/简历|求职|面试|招聘/i, 'resume interview ai assistant'],
+      [/资讯|新闻|日报|周刊|聚合|爬虫/i, 'ai news aggregator rss digest'],
+      [/记账|财务|消费|预算|理财/i, 'personal finance expense tracker ai'],
+      [/学习|课程|背单词|教育|辅导/i, 'interactive ai learning tutor'],
+      [/写作|文案|小红书|公众号|社媒|营销/i, 'ai content writing generator'],
+      [/电商|选品|购物|比价/i, 'ecommerce shopping ai agent'],
+      [/笔记|知识库|文档|pdf|总结/i, 'pdf knowledge base rag summarizer'],
+      [/代码|编程|调试|前端|网页/i, 'ai coding assistant web app']
+    ];
+
+    function buildIdeaQuery(rawIdea) {
+      const text = (rawIdea || '').trim();
+      const matched = [];
+      for (const [re, kw] of IDEA_DICT) {
+        if (re.test(text)) matched.push(kw);
+      }
+      const engWords = (text.match(/[a-zA-Z][a-zA-Z0-9_-]{1,20}/g) || []).slice(0, 4);
+      if (engWords.length) matched.push(engWords.join(' '));
+      return matched.length ? matched.slice(0, 2).join(' ') : 'ai agent beginner app';
+    }
+
+    async function searchIdeaCases(rawIdea) {
+      const idea = (rawIdea || '').trim();
+      if (!idea) { showToast('请先输入你的想法'); return; }
+      const q = buildIdeaQuery(idea);
+      state.ideaInput = idea;
+      state.ideaKeywords = q;
+      saveState();
+
+      ideaCache = { items: [], loading: true, error: '', query: q };
+      render();
+
+      const enc = encodeURIComponent(q);
+      const primaryTag = (q.split(/\s+/)[0] || 'ai').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+      const fetchJson = async (url) => {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 8000);
+        try {
+          const res = await fetch(url, { signal: ctrl.signal });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return await res.json();
+        } finally {
+          clearTimeout(tid);
+        }
+      };
+
+      const [ghRes, hnRes, devRes] = await Promise.allSettled([
+        fetchJson(`https://api.github.com/search/repositories?q=${enc}&sort=stars&order=desc&per_page=4`),
+        fetchJson(`https://hn.algolia.com/api/v1/search?query=${enc}&tags=story&hitsPerPage=4`),
+        fetchJson(`https://dev.to/api/articles?tag=${encodeURIComponent(primaryTag || 'ai')}&per_page=4`)
+      ]);
+
+      const merged = [];
+      if (ghRes.status === 'fulfilled') {
+        for (const r of (ghRes.value.items || [])) {
+          merged.push({
+            id: 'idea-gh-' + r.id,
+            channel: 'GitHub',
+            channelCls: 'learn',
+            title: `${r.full_name} · ★ ${Number(r.stargazers_count || 0).toLocaleString()}`,
+            summary: r.description || '开源参考实现',
+            url: r.html_url,
+            conceptId: classifyConcept(`${r.name} ${r.description || ''}`)
+          });
+        }
+      }
+      if (hnRes.status === 'fulfilled') {
+        for (const h of (hnRes.value.hits || [])) {
+          if (!h.title) continue;
+          merged.push({
+            id: 'idea-hn-' + h.objectID,
+            channel: 'HN 社媒',
+            channelCls: '',
+            title: h.title,
+            summary: `${h.points || 0} 赞 · ${h.num_comments || 0} 讨论`,
+            url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
+            conceptId: classifyConcept(h.title)
+          });
+        }
+      }
+      if (devRes.status === 'fulfilled' && Array.isArray(devRes.value)) {
+        for (const a of devRes.value.slice(0, 4)) {
+          merged.push({
+            id: 'idea-dev-' + a.id,
+            channel: 'Dev.to 社媒',
+            channelCls: 'build',
+            title: a.title,
+            summary: a.description || `${a.public_reactions_count || 0} 互动 · 实战教程`,
+            url: a.url,
+            conceptId: classifyConcept(`${a.title} ${a.description || ''}`)
+          });
+        }
+      }
+
+      if (merged.length === 0) {
+        ideaCache.error = '当前网络暂无法直连外部接口，已为你匹配站内精选参考案例。';
+        ideaCache.items = CURATED_NEWS.map(c => ({
+          id: 'idea-fb-' + c.id,
+          channel: '站内参考',
+          channelCls: 'learn',
+          title: c.title,
+          summary: c.summary,
+          url: c.url,
+          conceptId: c.conceptId
+        }));
+      } else {
+        ideaCache.items = merged;
+      }
+      ideaCache.loading = false;
+      render();
+    }
+
+    async function fetchLiveSource(kind, force = false) {
+      const bucket = liveCache[kind];
+      if (!bucket || bucket.loading) return;
+      if (!force && bucket.items.length > 0) return;
+
+      bucket.loading = true;
+      bucket.error = '';
+      render();
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 8000);
+
+      try {
+        if (kind === 'hn') {
+          const res = await fetch('https://hn.algolia.com/api/v1/search_by_date?query=AI+LLM+Agent&tags=story&hitsPerPage=12', { signal: controller.signal });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          bucket.items = (data.hits || []).filter(h => h.title).map(h => {
+            const cid = classifyConcept(h.title);
+            const meta = conceptMeta(cid);
+            return {
+              id: 'hn-' + h.objectID,
+              source: 'HN 实时',
+              date: (h.created_at || '').slice(0, 10) || '今日',
+              title: h.title,
+              summary: `${h.points || 0} 赞 · ${h.num_comments || 0} 讨论`,
+              plainExplain: `实时社区热点，已自动映射至「${meta.label}」轨道。`,
+              pmInsight: '观察高频痛点，提炼可落地的微工具场景。',
+              url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
+              conceptId: cid,
+              blueprintId: meta.blueprintId
+            };
+          });
+          bucket.updatedAt = new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
+        } else if (kind === 'github') {
+          const res = await fetch('https://api.github.com/search/repositories?q=topic:ai-agent+OR+topic:llm+stars:>300&sort=updated&order=desc&per_page=10', { signal: controller.signal });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          bucket.items = (data.items || []).map(repo => {
+            const cid = classifyConcept(`${repo.name} ${repo.description || ''} ${(repo.topics || []).join(' ')}`);
+            const meta = conceptMeta(cid);
+            return {
+              id: 'gh-' + repo.id,
+              source: 'GitHub',
+              date: (repo.updated_at || '').slice(0, 10) || '活跃',
+              title: `${repo.full_name} · ★ ${Number(repo.stargazers_count || 0).toLocaleString()}`,
+              summary: repo.description || '开源 AI 项目',
+              plainExplain: `开源仓库（${repo.language || '多语言'}），关联「${meta.label}」轨道。`,
+              pmInsight: '拆解 README 的输入与输出，即可在工坊仿做轻量原型。',
+              url: repo.html_url,
+              conceptId: cid,
+              blueprintId: meta.blueprintId
+            };
+          });
+          bucket.updatedAt = new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
+        } else if (kind === 'custom') {
+          const targetUrl = state.byok.digestUrl || './data/daily-digest.json';
+          const res = await fetch(targetUrl, { signal: controller.signal });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          bucket.items = (data.items || []).map(x => ({
+            ...x,
+            conceptId: x.conceptId || classifyConcept(x.title || x.title_en || ''),
+            blueprintId: x.blueprintId || 'news-digest'
+          }));
+          bucket.updatedAt = (data.updatedAt || '').slice(0, 16).replace('T', ' ') || '已同步';
+        }
+      } catch (err) {
+        bucket.error = '当前网络暂无法直连，可切换至「中文精选」。';
+      } finally {
+        clearTimeout(timeoutId);
+        bucket.loading = false;
+        render();
+      }
+    }
+
+    function goNav(nav) {
+      state.nav = nav;
+      saveState();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (nav === 'explore' && (state.exploreTab === 'hn' || state.exploreTab === 'github')) {
+        fetchLiveSource(state.exploreTab, false);
+      }
+    }
+
+    function jumpToLearn(conceptId) {
+      closeModal();
+      state.learnTrack = LEARNING_TRACKS.some(t => t.id === conceptId) ? conceptId : 'agent';
+      goNav('learn');
+    }
+
+    function jumpToStudioFromContext(blueprintId, sampleInputOverride) {
+      closeModal();
+      const bp = BLUEPRINTS[blueprintId] || BLUEPRINTS['news-digest'];
+      state.builder = { ...bp, steps: [...bp.steps] };
+      state.testInput = sampleInputOverride || bp.sampleInput;
+      state.testExtra = bp.sampleExtra;
+      state.lastRunOutput = '';
+      state.studioTab = 'builder';
+      goNav('studio');
+      showToast('已带入工坊');
+    }
+
+    function compilePrompt(b, userInput, userExtra) {
+      const stepsText = (b.steps || []).map((s, i) => `${i + 1}. ${s}`).join('\n');
+      return `# 角色\n${b.role || 'AI 助手'}（用户：${b.targetUser || '通用'}）\n\n# 步骤\n${stepsText || '1. 分析并输出结论'}\n\n# 格式\n${b.format || 'Markdown'}\n\n# 约束\n${b.constraints || '实事求是，禁止编造。'}\n\n# 输入\n- ${b.inputLabel || '核心输入'}：${userInput || '（空）'}\n${b.extraLabel ? `- ${b.extraLabel}：${userExtra || '无'}` : ''}`;
+    }
+
+    function simulateOfflineExecution(b, userInput, userExtra) {
+      const cleanInput = (userInput || '').trim() || '（未填写）';
+      const cleanExtra = (userExtra || '').trim();
+      const stepLines = (b.steps || []).map((step, i) => {
+        if (step.includes('一句话') || step.includes('痛点')) {
+          return `${i + 1}. ${step}\n→ 围绕「${cleanInput.slice(0, 36)}${cleanInput.length > 36 ? '...' : ''}」，提炼面向「${b.targetUser}」的核心抓手。`;
+        }
+        if (step.includes('核实') || step.includes('限制')) {
+          return `${i + 1}. ${step}\n→ [待核实] 涉及未提供的数据或边界条件，按约束不作编造。`;
+        }
+        if (step.includes('共情') || step.includes('进展')) {
+          return `${i + 1}. ${step}\n→ “非常理解您的心情，已为您优先核实进度${cleanExtra ? '（' + cleanExtra + '）' : ''}。”`;
+        }
+        return `${i + 1}. ${step}\n→ 按「${b.format}」完成结构化输出${cleanExtra ? '，已结合补充条件：' + cleanExtra : ''}。`;
+      }).join('\n\n');
+      return `${b.name}\n\n${stepLines}`;
+    }
+
+    async function runMiniAppTest() {
+      const b = state.builder;
+      const inputVal = state.testInput.trim();
+      if (!inputVal) { showToast('请先填写测试内容'); return; }
+      const compiled = compilePrompt(b, inputVal, state.testExtra);
+
+      if (state.byok.apiKey && state.byok.endpoint) {
+        state.lastRunOutput = '运行中...';
+        render();
+        try {
+          const res = await fetch(state.byok.endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + state.byok.apiKey },
+            body: JSON.stringify({
+              model: state.byok.model || 'gpt-4o-mini',
+              messages: [
+                { role: 'system', content: `你是${b.role}。约束：${b.constraints}` },
+                { role: 'user', content: compiled }
+              ],
+              temperature: 0.4
+            })
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          const reply = data?.choices?.[0]?.message?.content;
+          if (!reply) throw new Error('空响应');
+          state.lastRunOutput = reply;
+          saveState();
+          render();
+          showToast('模型运行完成');
+          return;
+        } catch (err) {
+          state.lastRunOutput = simulateOfflineExecution(b, inputVal, state.testExtra);
+          saveState();
+          render();
+          showToast('接口异常，已切回本地试跑');
+          return;
+        }
+      }
+
+      state.lastRunOutput = simulateOfflineExecution(b, inputVal, state.testExtra);
+      saveState();
+      render();
+      showToast('试跑完成');
+    }
+
+    function exportStandaloneHtml(b) {
+      const safeName = (b.name || 'ai-tool').replace(/[\\/:*?"<>|]/g, '-');
+      const stepsJson = JSON.stringify(b.steps || []);
+      const html = `<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(b.name)}</title>
+<style>
+body{margin:0;background:#f6f6f3;color:#1c1d1b;font:16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif;padding:32px 16px}
+.wrap{max-width:640px;margin:0 auto;background:#fff;border:1px solid #e4e5e0;border-radius:16px;padding:32px}
+h1{margin:0 0 24px;font-size:28px;line-height:1.2}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 8px}
+textarea,input{width:100%;box-sizing:border-box;padding:8px 16px;border:1px solid #c9cbc4;border-radius:8px;font:inherit}
+textarea{min-height:96px}
+.row{display:flex;gap:8px;margin-top:24px}
+button{cursor:pointer;min-height:40px;padding:8px 16px;border-radius:8px;border:1px solid #1c1d1b;background:#1c1d1b;color:#fff;font-weight:600}
+button.sec{background:#fff;color:#1c1d1b}
+pre{white-space:pre-wrap;background:#f6f6f3;border-radius:8px;padding:16px;margin-top:24px;font-family:inherit;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>${esc(b.name)}</h1>
+  <label for="in1">${esc(b.inputLabel || '核心输入')}</label>
+  <textarea id="in1" placeholder="${esc(b.inputPlaceholder || '')}"></textarea>
+  ${b.extraLabel ? `<label for="in2">${esc(b.extraLabel)}</label><input id="in2" placeholder="${esc(b.extraPlaceholder || '')}">` : ''}
+  <div class="row">
+    <button onclick="gen()">生成</button>
+    <button class="sec" id="cpBtn" onclick="cp()">复制</button>
+  </div>
+  <pre id="out"></pre>
+</div>
+<script>
+const CFG={role:${JSON.stringify(b.role || '')},targetUser:${JSON.stringify(b.targetUser || '')},format:${JSON.stringify(b.format || '')},constraints:${JSON.stringify(b.constraints || '')},inputLabel:${JSON.stringify(b.inputLabel || '核心输入')},extraLabel:${JSON.stringify(b.extraLabel || '')},steps:${stepsJson}};
+function gen(){
+  const v1=document.getElementById('in1').value.trim();
+  const v2=document.getElementById('in2')?document.getElementById('in2').value.trim():'';
+  if(!v1){document.getElementById('out').textContent='请输入内容';return;}
+  const st=CFG.steps.map((s,i)=>(i+1)+'. '+s).join('\\n');
+  document.getElementById('out').textContent='# 角色\\n'+CFG.role+'\\n\\n# 步骤\\n'+st+'\\n\\n# 格式\\n'+CFG.format+'\\n\\n# 约束\\n'+CFG.constraints+'\\n\\n# 输入\\n- '+CFG.inputLabel+'：'+v1+(CFG.extraLabel?'\\n- '+CFG.extraLabel+'：'+(v2||'无'):'');
+}
+function cp(){
+  const t=document.getElementById('out').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).catch(()=>{});}
+  const btn=document.getElementById('cpBtn');
+  if(btn){btn.textContent='已复制';setTimeout(()=>{btn.textContent='复制';},1500);}
+}
+<\/script>
+</body>
+</html>`;
+      const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${safeName}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      showToast(`已导出 ${safeName}.html`);
+    }
+
+    function saveToPortfolio() {
+      const b = state.builder;
+      if (!b.name.trim()) { showToast('请填写名称'); return; }
+      state.portfolio.unshift({
+        ...b,
+        steps: [...(b.steps || [])],
+        id: 'work-' + Date.now(),
+        createdAt: new Date().toLocaleDateString('zh-CN')
+      });
+      state.studioTab = 'portfolio';
+      saveState();
+      render();
+      showToast('已保存至作品集');
+    }
+
+    function svgPlate(type) {
+      if (type === 'explore') {
+        return `<svg class="pillar-plate" viewBox="0 0 360 200" aria-hidden="true">
+          <rect width="360" height="200" fill="#f6f6f3"/>
+          <circle cx="268" cy="64" r="32" fill="#ae351f"/>
+          <path d="M0 160 Q96 108 184 148 T360 120" fill="none" stroke="#1c1d1b" stroke-width="2"/>
+        </svg>`;
+      }
+      if (type === 'learn') {
+        return `<svg class="pillar-plate" viewBox="0 0 360 200" aria-hidden="true">
+          <rect width="360" height="200" fill="#eff6f2"/>
+          <circle cx="180" cy="64" r="24" fill="#176952"/>
+          <path d="M64 144 Q124 120 180 140 Q236 120 296 144" fill="none" stroke="#1c1d1b" stroke-width="2"/>
+          <line x1="180" y1="96" x2="180" y2="144" stroke="#176952" stroke-width="2"/>
+        </svg>`;
+      }
+      return `<svg class="pillar-plate" viewBox="0 0 360 200" aria-hidden="true">
+        <rect width="360" height="200" fill="#fdf6ec"/>
+        <circle cx="256" cy="56" r="24" fill="#b45309"/>
+        <rect x="64" y="128" width="64" height="32" rx="4" fill="none" stroke="#1c1d1b" stroke-width="2"/>
+        <rect x="148" y="104" width="64" height="56" rx="4" fill="none" stroke="#1c1d1b" stroke-width="2"/>
+        <rect x="232" y="88" width="64" height="72" rx="4" fill="#b45309" opacity="0.18" stroke="#b45309" stroke-width="2"/>
+      </svg>`;
+    }
+
+    function renderHome() {
+      const readCount = state.readNewsIds.length;
+      const quizCount = state.passedTracks.length;
+      const workCount = state.portfolio.length;
+
+      return `
+        <section class="hero">
+          <div>
+            <h1>读一条 <span>AI 资讯</span>，<br>做出你的第一个小工具</h1>
+            <p class="hero-sub prose">资讯 → 原理与例题 → 可导出 HTML 成品</p>
+            <div class="hero-actions">
+              <button class="btn btn-accent" type="button" data-action="go-explore">开始浏览资讯 →</button>
+              <button class="btn" type="button" data-action="go-studio">进入作品工坊</button>
+            </div>
+          </div>
+
+          <div class="progress-box" aria-label="学习进度">
+            <button class="progress-row" type="button" data-action="go-explore">
+              <span>01 · 已读资讯</span>
+              <b>${readCount}</b>
+            </button>
+            <button class="progress-row" type="button" data-action="go-learn">
+              <span>02 · 通过例题</span>
+              <b>${quizCount} / ${LEARNING_TRACKS.length}</b>
+            </button>
+            <button class="progress-row" type="button" data-action="go-studio">
+              <span>03 · 我的作品</span>
+              <b>${workCount}</b>
+            </button>
+          </div>
+        </section>
+
+        <section class="grid-3">
+          <button class="pillar-card" type="button" data-action="go-explore">
+            ${svgPlate('explore')}
+            <div class="pillar-body">
+              <span class="pillar-step">STEP 01</span>
+              <h2>实时资讯</h2>
+            </div>
+          </button>
+
+          <button class="pillar-card" type="button" data-action="go-learn">
+            ${svgPlate('learn')}
+            <div class="pillar-body">
+              <span class="pillar-step">STEP 02</span>
+              <h2>原理与例题</h2>
+            </div>
+          </button>
+
+          <button class="pillar-card" type="button" data-action="go-studio">
+            ${svgPlate('build')}
+            <div class="pillar-body">
+              <span class="pillar-step">STEP 03</span>
+              <h2>作品工坊</h2>
+            </div>
+          </button>
+        </section>
+      `;
+    }
+
+    function getActiveNewsList() {
+      if (state.exploreTab === 'hn') return liveCache.hn.items;
+      if (state.exploreTab === 'github') return liveCache.github.items;
+      if (state.exploreTab === 'custom') return liveCache.custom.items;
+      if (state.exploreTab === 'bookmarks') return state.bookmarks;
+      return CURATED_NEWS;
+    }
+
+    function renderExplore() {
+      const tab = state.exploreTab;
+      const bucket = liveCache[tab];
+      let items = getActiveNewsList();
+
+      if (state.exploreConcept !== 'all') {
+        items = items.filter(x => x.conceptId === state.exploreConcept);
+      }
+      if (state.exploreSearch.trim()) {
+        const q = state.exploreSearch.trim().toLowerCase();
+        items = items.filter(x => (x.title + ' ' + (x.summary || '')).toLowerCase().includes(q));
+      }
+
+      const tipMsg = tab === 'hn' || tab === 'github'
+        ? (bucket.updatedAt ? `免费公开接口 · 更新于 ${bucket.updatedAt}` : '直连免费公开 API，无需 ChatGPT Key')
+        : tab === 'bookmarks'
+          ? '所有已收藏的资讯与案例统一汇总于此'
+          : '内置中文深度解码，离线可用';
+
+      return `
+        <div class="page-head">
+          <div class="page-head-title">
+            <h1>实时资讯</h1>
+            ${infoTooltip(tipMsg, '数据源说明')}
+          </div>
+          ${(tab === 'hn' || tab === 'github') ? `<button class="btn" type="button" data-action="refresh-live">刷新</button>` : ''}
+        </div>
+
+        <div class="control-bar">
+          <div class="seg-group" role="tablist" aria-label="数据源">
+            <button class="seg-btn ${tab === 'hn' ? 'active' : ''}" type="button" data-explore-tab="hn">HN 实时</button>
+            <button class="seg-btn ${tab === 'github' ? 'active' : ''}" type="button" data-explore-tab="github">GitHub</button>
+            ${(liveCache.custom.items.length > 0 || state.byok.digestUrl) ? `<button class="seg-btn ${tab === 'custom' ? 'active' : ''}" type="button" data-explore-tab="custom">每日日报</button>` : ''}
+            <button class="seg-btn ${tab === 'curated' ? 'active' : ''}" type="button" data-explore-tab="curated">中文精选</button>
+            <button class="seg-btn ${tab === 'bookmarks' ? 'active' : ''}" type="button" data-explore-tab="bookmarks">收藏 (${state.bookmarks.length})</button>
+          </div>
+
+          <div class="control-right">
+            <select class="select-input" id="exploreConceptSelect" aria-label="按主题筛选">
+              <option value="all" ${state.exploreConcept === 'all' ? 'selected' : ''}>全部主题</option>
+              <option value="agent" ${state.exploreConcept === 'agent' ? 'selected' : ''}>Agent</option>
+              <option value="prompt" ${state.exploreConcept === 'prompt' ? 'selected' : ''}>Prompt</option>
+              <option value="model" ${state.exploreConcept === 'model' ? 'selected' : ''}>模型</option>
+              <option value="rag" ${state.exploreConcept === 'rag' ? 'selected' : ''}>RAG</option>
+            </select>
+            <input class="search-input" id="exploreSearchInput" type="search" aria-label="搜索资讯" placeholder="搜索..." value="${esc(state.exploreSearch)}">
+          </div>
+        </div>
+
+        ${(tab === 'hn' || tab === 'github') && bucket.loading && items.length === 0 ? `
+          <div class="block-wash">正在拉取...</div>
+        ` : items.length === 0 ? `
+          <div class="block-wash">
+            <p class="prose">${bucket && bucket.error ? esc(bucket.error) : '暂无匹配条目。'}</p>
+            ${tab !== 'curated' ? `<div style="margin-top:var(--sp-2)"><button class="btn btn-primary" type="button" data-explore-tab="curated">查看中文精选</button></div>` : ''}
+          </div>
+        ` : `
+          <div class="grid-2">
+            ${items.map(item => {
+              const cm = conceptMeta(item.conceptId);
+              const saved = isBookmarked(item.id);
+              return `
+                <article class="card">
+                  <div class="card-meta">
+                    <span class="tag-dot ${cm.cls}">${esc(cm.label)}</span>
+                    <span>${esc(item.date || '')}</span>
+                  </div>
+                  <h3>${esc(item.title)}</h3>
+                  <p class="card-text prose">${esc(item.summary || '')}</p>
+                  <div class="card-actions">
+                    <div style="display:flex;gap:var(--sp-1)">
+                      <button class="btn btn-primary" type="button" data-open-news="${esc(item.id)}">拆解</button>
+                      <button class="btn" type="button" data-quick-build="${esc(item.id)}">动手做</button>
+                    </div>
+                    <button class="btn btn-ghost" type="button" data-bookmark-news="${esc(item.id)}" aria-label="${saved ? '取消收藏' : '收藏'}">${saved ? '★' : '☆'}</button>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        `}
+      `;
+    }
+
+    function renderLearn() {
+      const track = LEARNING_TRACKS.find(t => t.id === state.learnTrack) || LEARNING_TRACKS[0];
+      const chosen = state.quizAnswers[track.id];
+      const answered = chosen !== undefined;
+      const isRight = answered && chosen === track.quiz.answer;
+
+      const vol = state.simVolume;
+      const aiRate = state.simAiRate;
+      const oldCost = vol * 12;
+      const newCost = Math.round(vol * (aiRate / 100) * 1.5 + vol * (1 - aiRate / 100) * 12);
+      const savedCost = oldCost - newCost;
+
+      return `
+        <div class="page-head">
+          <div class="page-head-title">
+            <h1>原理与例题</h1>
+            ${infoTooltip('每条轨道对应真实案例与正反例题，学完可一键带入工坊。', '学习模块说明')}
+          </div>
+          <button class="btn btn-build" type="button" data-learn-build="${track.id}">去工坊实操 →</button>
+        </div>
+
+        <div class="learn-layout">
+          <aside class="track-nav" aria-label="知识点列表">
+            ${LEARNING_TRACKS.map(t => {
+              const passed = state.passedTracks.includes(t.id);
+              return `
+                <button class="track-btn ${t.id === track.id ? 'active' : ''}" type="button" data-select-track="${t.id}">
+                  <span>${esc(t.title)}</span>
+                  ${passed ? '<span aria-label="已通关">✓</span>' : ''}
+                </button>
+              `;
+            }).join('')}
+          </aside>
+
+          <section class="learn-body">
+            <div>
+              <h2>${esc(track.title)}</h2>
+              <p class="prose" style="margin-top:var(--sp-2)">${esc(track.concept)}</p>
+            </div>
+
+            <div class="block-wash">
+              <h3>${esc(track.caseTitle)}</h3>
+              <p class="prose" style="margin-top:var(--sp-1);color:var(--ink-soft)">${esc(track.caseBody)}</p>
+            </div>
+
+            <div class="compare-grid">
+              <div class="block-wash">
+                <h3 style="color:var(--accent)">✗ 模糊写法</h3>
+                <div class="code-box">${esc(track.badExample)}</div>
+              </div>
+              <div class="block-learn">
+                <h3 style="color:var(--learn)">✓ 结构化写法</h3>
+                <div class="code-box">${esc(track.goodExample)}</div>
+              </div>
+            </div>
+
+            ${track.hasSimulator ? `
+              <div class="block-learn">
+                <div style="display:flex;align-items:center;gap:var(--sp-1);margin-bottom:var(--sp-2)">
+                  <h3>成本测算</h3>
+                  ${infoTooltip('教学假设：纯人工 ¥12/单，AI 处理 ¥1.5/单。', '测算假设说明')}
+                </div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--sp-2)">
+                  <div>
+                    <label for="simVolRange" style="font-size:13px;font-weight:600;display:block;margin-bottom:var(--sp-1)">月工单：${vol}</label>
+                    <input type="range" id="simVolRange" min="200" max="5000" step="100" value="${vol}" style="width:100%;accent-color:var(--learn)">
+                  </div>
+                  <div>
+                    <label for="simRateRange" style="font-size:13px;font-weight:600;display:block;margin-bottom:var(--sp-1)">AI 解决率：${aiRate}%</label>
+                    <input type="range" id="simRateRange" min="10" max="90" step="5" value="${aiRate}" style="width:100%;accent-color:var(--learn)">
+                  </div>
+                </div>
+                <div class="sim-metrics">
+                  <div class="sim-stat"><small>纯人工</small><strong>¥${oldCost.toLocaleString()}</strong></div>
+                  <div class="sim-stat"><small>人机协同</small><strong>¥${newCost.toLocaleString()}</strong></div>
+                  <div class="sim-stat"><small>月节省</small><strong style="color:var(--accent)">¥${savedCost.toLocaleString()}</strong></div>
+                </div>
+              </div>
+            ` : ''}
+
+            <div>
+              <h2>例题检验</h2>
+              <p class="prose" style="margin-top:var(--sp-1)">${esc(track.quiz.q)}</p>
+              <div class="choice-list">
+                ${track.quiz.options.map((opt, idx) => {
+                  let cls = 'choice-btn';
+                  if (answered) {
+                    if (idx === track.quiz.answer) cls += ' correct';
+                    else if (idx === chosen) cls += ' wrong';
+                  }
+                  return `<button class="${cls}" type="button" data-quiz-choice="${idx}" ${answered ? 'disabled' : ''}>${String.fromCharCode(65 + idx)}. ${esc(opt)}</button>`;
+                }).join('')}
+              </div>
+
+              ${answered ? `
+                <div class="${isRight ? 'block-learn' : 'block-wash'}" style="margin-top:var(--sp-2);max-width:38em">
+                  <p class="prose" style="font-size:14px">${esc(track.quiz.explain)}</p>
+                  <div style="display:flex;gap:var(--sp-1);margin-top:var(--sp-2)">
+                    <button class="btn btn-build" type="button" data-learn-build="${track.id}">进入工坊实践 →</button>
+                    ${!isRight ? `<button class="btn" type="button" data-quiz-reset="${track.id}">重做</button>` : ''}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderStudio() {
+      const tab = state.studioTab;
+      const b = state.builder;
+
+      return `
+        <div class="page-head">
+          <div class="page-head-title">
+            <h1>作品工坊</h1>
+            ${infoTooltip(state.byok.apiKey ? '已启用自有模型 Key 实时调用。' : '当前为免 Key 本地试跑引擎，右上角设置可填自有 Key。', '运行模式说明')}
+          </div>
+        </div>
+
+        <div class="control-bar">
+          <div class="seg-group" role="tablist" aria-label="工坊视图">
+            <button class="seg-btn ${tab === 'idea' ? 'active' : ''}" type="button" data-studio-tab="idea">想法找案例</button>
+            <button class="seg-btn ${tab === 'builder' ? 'active' : ''}" type="button" data-studio-tab="builder">拼装</button>
+            <button class="seg-btn ${tab === 'portfolio' ? 'active' : ''}" type="button" data-studio-tab="portfolio">作品集 (${state.portfolio.length})</button>
+          </div>
+
+          ${tab === 'idea' ? `
+          <div class="form-stack" style="max-width:44em;margin-bottom:var(--sp-5)">
+            <div class="field">
+              <label for="ideaInputArea">输入你的产品想法</label>
+              <textarea id="ideaInputArea" placeholder="例如：帮大学生快速对比多篇论文的文献综述 AI 助手">${esc(state.ideaInput)}</textarea>
+            </div>
+            <div style="display:flex;align-items:center;gap:var(--sp-2);flex-wrap:wrap">
+              <button class="btn btn-accent" type="button" data-action="match-idea">拉取 GitHub 与社媒案例</button>
+              <button class="btn" type="button" data-action="idea-to-builder">直接进入拼装</button>
+              ${infoTooltip('自动提取关键词并并发检索 GitHub、Hacker News 与 Dev.to 公开案例。', '案例检索说明')}
+            </div>
+          </div>
+
+          ${ideaCache.loading ? `
+            <div class="block-wash">正在并发检索 GitHub、Hacker News 与 Dev.to...</div>
+          ` : ideaCache.items.length > 0 ? `
+            ${ideaCache.error ? `<div class="block-wash" style="margin-bottom:var(--sp-3)"><p class="prose">${esc(ideaCache.error)}</p></div>` : ''}
+            <div class="grid-2">
+              ${ideaCache.items.map(c => `
+                <article class="card">
+                  <div class="card-meta">
+                    <span class="tag-dot ${c.channelCls}">${esc(c.channel)}</span>
+                    ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">原文 ↗</a>` : ''}
+                  </div>
+                  <h3>${esc(c.title)}</h3>
+                  <p class="card-text prose">${esc(c.summary)}</p>
+                  <div class="card-actions">
+                    <button class="btn btn-build" type="button" data-adopt-case="${esc(c.id)}">借鉴进工坊 →</button>
+                    <button class="btn btn-ghost" type="button" data-case-learn="${esc(c.conceptId)}">看原理</button>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          ` : ''}
+        ` : tab === 'builder' ? `
+            <div class="control-right">
+              <select class="select-input" id="blueprintSelect" aria-label="选择模板">
+                ${Object.values(BLUEPRINTS).map(bp =>
+                  `<option value="${bp.id}" ${b.id === bp.id ? 'selected' : ''}>模板：${esc(bp.name)}</option>`
+                ).join('')}
+              </select>
+            </div>
+          ` : ''}
+        </div>
+
+        ${tab === 'builder' ? `
+          <div class="studio-grid">
+            <div class="form-stack">
+              <div class="field">
+                <label for="bName">名称</label>
+                <input id="bName" data-bfield="name" value="${esc(b.name)}">
+              </div>
+              <div class="field">
+                <label for="bUser">目标用户</label>
+                <input id="bUser" data-bfield="targetUser" value="${esc(b.targetUser)}">
+              </div>
+              <div class="field">
+                <label for="bRole">AI 角色</label>
+                <input id="bRole" data-bfield="role" value="${esc(b.role)}">
+              </div>
+              <div class="field">
+                <label for="bInputLabel">主输入项标签</label>
+                <input id="bInputLabel" data-bfield="inputLabel" value="${esc(b.inputLabel)}">
+              </div>
+              <div class="field">
+                <label>执行步骤</label>
+                <div class="step-chips">
+                  ${ALL_STEPS_POOL.map(step => {
+                    const on = (b.steps || []).includes(step);
+                    return `<button class="chip ${on ? 'on' : ''}" type="button" data-toggle-step="${esc(step)}">${esc(step)}</button>`;
+                  }).join('')}
+                </div>
+              </div>
+              <div class="field">
+                <label for="bFormat">输出格式</label>
+                <select id="bFormat" data-bfield="format">
+                  ${['结构化解读卡片', '对比表格 + 建议', '可直接发送的话术', '分步执行清单', 'JSON 结构'].map(opt =>
+                    `<option value="${esc(opt)}" ${b.format === opt ? 'selected' : ''}>${esc(opt)}</option>`
+                  ).join('')}
+                </select>
+              </div>
+              <div class="field">
+                <label for="bConstraints">约束规则</label>
+                <textarea id="bConstraints" data-bfield="constraints">${esc(b.constraints)}</textarea>
+              </div>
+            </div>
+
+            <div class="preview-panel">
+              <h2 id="previewTitle">${esc(b.name || '预览')}</h2>
+
+              <div class="field">
+                <label for="testInputArea">${esc(b.inputLabel || '核心输入')}</label>
+                <textarea id="testInputArea" placeholder="${esc(b.inputPlaceholder || '')}">${esc(state.testInput)}</textarea>
+              </div>
+
+              ${b.extraLabel ? `
+                <div class="field">
+                  <label for="testExtraInput">${esc(b.extraLabel)}</label>
+                  <input id="testExtraInput" value="${esc(state.testExtra)}" placeholder="${esc(b.extraPlaceholder || '')}">
+                </div>
+              ` : ''}
+
+              <div style="display:flex;gap:var(--sp-1);flex-wrap:wrap">
+                <button class="btn btn-build" type="button" data-action="run-test">试跑</button>
+                <button class="btn" type="button" data-action="copy-prompt">复制 Prompt</button>
+                <button class="btn" type="button" data-action="export-html">导出 HTML</button>
+                <button class="btn btn-primary" type="button" data-action="save-portfolio">保存</button>
+              </div>
+
+              <div class="output-box" id="studioOutputBox" aria-live="polite">${esc(state.lastRunOutput)}</div>
+            </div>
+          </div>
+        ` : `
+          <div class="grid-2">
+            ${state.portfolio.map(w => `
+              <article class="card">
+                <div class="card-meta">
+                  <span class="tag-dot build">${esc(w.format)}</span>
+                  <span>${esc(w.createdAt || '')}</span>
+                </div>
+                <h3>${esc(w.name)}</h3>
+                <p class="card-text prose">${esc(w.targetUser)}</p>
+                <div class="card-actions">
+                  <div style="display:flex;gap:var(--sp-1)">
+                    <button class="btn btn-primary" type="button" data-open-work="${esc(w.id)}">打开</button>
+                    <button class="btn" type="button" data-export-work="${esc(w.id)}">导出 HTML</button>
+                  </div>
+                  ${w.id !== 'demo-work-1' ? `<button class="btn btn-ghost" type="button" data-confirm-delete="${esc(w.id)}">删除</button>` : ''}
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        `}
+      `;
+    }
+
+    function openNewsModal(newsId) {
+      const all = [...liveCache.hn.items, ...liveCache.github.items, ...CURATED_NEWS, ...state.bookmarks];
+      const item = all.find(x => x.id === newsId);
+      if (!item) return;
+
+      if (!state.readNewsIds.includes(item.id)) {
+        state.readNewsIds.push(item.id);
+        saveState();
+      }
+      const cm = conceptMeta(item.conceptId);
+      const saved = isBookmarked(item.id);
+
+      const box = document.getElementById('modalContent');
+      box.innerHTML = `
+        <div class="modal-head">
+          <h2>${esc(item.title)}</h2>
+          <button class="icon-btn" type="button" id="closeModalBtn" aria-label="关闭">✕</button>
+        </div>
+
+        <p class="prose">${esc(item.summary)}</p>
+
+        <div class="block-wash">
+          <p class="prose" style="font-size:14px">${esc(item.plainExplain || '')}</p>
+          <p class="prose" style="font-size:14px;margin-top:var(--sp-1);color:var(--ink-soft)">${esc(item.pmInsight || '')}</p>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--sp-2)">
+          <div style="display:flex;gap:var(--sp-1);flex-wrap:wrap">
+            <button class="btn btn-learn" type="button" id="modalGoLearn">学「${esc(cm.label)}」→</button>
+            <button class="btn btn-build" type="button" id="modalGoBuild">带入工坊 →</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--sp-2)">
+            ${item.url ? `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">原文 ↗</a>` : ''}
+            <button class="btn btn-ghost" type="button" id="modalBookmarkBtn">${saved ? '★ 已收藏' : '☆ 收藏'}</button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('modalBookmarkBtn').addEventListener('click', () => {
+        toggleBookmark(item);
+        openNewsModal(item.id);
+      });
+      document.getElementById('modalGoLearn').addEventListener('click', () => jumpToLearn(item.conceptId));
+      document.getElementById('modalGoBuild').addEventListener('click', () => {
+        jumpToStudioFromContext(item.blueprintId || cm.blueprintId, `${item.title}\n${item.summary}`);
+      });
+      render();
+    }
+
+    function openConfirmDeleteModal(workId) {
+      const work = state.portfolio.find(w => w.id === workId);
+      if (!work) return;
+      const box = document.getElementById('modalContent');
+      box.innerHTML = `
+        <div class="modal-head">
+          <h2>确认删除作品</h2>
+          <button class="icon-btn" type="button" id="closeModalBtn" aria-label="关闭">✕</button>
+        </div>
+        <div class="danger-note">
+          删除「${esc(work.name)}」后将无法恢复。如需留存，请先取消并导出 HTML。
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:var(--sp-1)">
+          <button class="btn" type="button" id="cancelDelBtn">取消</button>
+          <button class="btn btn-danger" type="button" id="confirmDelBtn">永久删除</button>
+        </div>
+      `;
+      document.getElementById('modalBackdrop').classList.add('open');
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('cancelDelBtn').addEventListener('click', closeModal);
+      document.getElementById('confirmDelBtn').addEventListener('click', () => {
+        state.portfolio = state.portfolio.filter(w => w.id !== workId);
+        saveState();
+        closeModal();
+        render();
+        showToast('已删除');
+      });
+    }
+
+    function openSettingsModal() {
+      const box = document.getElementById('modalContent');
+      box.innerHTML = `
+        <div class="modal-head">
+          <div style="display:flex;align-items:center;gap:var(--sp-1)">
+            <h2>模型设置（BYOK）</h2>
+            ${infoTooltip('密钥仅保存在本地浏览器，留空即使用内置免 Key 试跑引擎。', '隐私说明')}
+          </div>
+          <button class="icon-btn" type="button" id="closeModalBtn" aria-label="关闭">✕</button>
+        </div>
+
+        <div class="form-stack">
+          <div class="field">
+            <label for="byokEndpoint">API Endpoint</label>
+            <input id="byokEndpoint" value="${esc(state.byok.endpoint)}">
+          </div>
+          <div class="field">
+            <label for="byokModel">Model</label>
+            <input id="byokModel" value="${esc(state.byok.model)}">
+          </div>
+          <div class="field">
+            <label for="byokKey">API Key</label>
+            <input id="byokKey" type="password" value="${esc(state.byok.apiKey)}" placeholder="sk-...">
+          </div>
+          <div class="field">
+            <label for="byokDigestUrl">GitHub Actions 日报 JSON 地址（可选）</label>
+            <input id="byokDigestUrl" value="${esc(state.byok.digestUrl || '')}" placeholder="https://<user>.github.io/<repo>/data/daily-digest.json">
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:flex-end;gap:var(--sp-1)">
+          ${state.byok.apiKey ? `<button class="btn" type="button" id="clearByokBtn">清空密钥</button>` : ''}
+          <button class="btn btn-primary" type="button" id="saveByokBtn">保存</button>
+        </div>
+      `;
+      document.getElementById('modalBackdrop').classList.add('open');
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('saveByokBtn').addEventListener('click', () => {
+        state.byok.endpoint = document.getElementById('byokEndpoint').value.trim() || 'https://api.openai.com/v1/chat/completions';
+        state.byok.model = document.getElementById('byokModel').value.trim() || 'gpt-4o-mini';
+        state.byok.apiKey = document.getElementById('byokKey').value.trim();
+        state.byok.digestUrl = document.getElementById('byokDigestUrl').value.trim();
+        saveState();
+        closeModal();
+        render();
+        showToast('已保存');
+      });
+      const clearBtn = document.getElementById('clearByokBtn');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          state.byok.apiKey = '';
+          saveState();
+          closeModal();
+          render();
+          showToast('已清空密钥');
+        });
+      }
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    }
+
+    function render() {
+      document.querySelectorAll('[data-nav]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.nav === state.nav);
+      });
+      document.getElementById('openSettingsBtn').classList.toggle('has-key', !!state.byok.apiKey);
+
+      const root = document.getElementById('appRoot');
+      if (state.nav === 'home') root.innerHTML = renderHome();
+      else if (state.nav === 'explore') root.innerHTML = renderExplore();
+      else if (state.nav === 'learn') root.innerHTML = renderLearn();
+      else root.innerHTML = renderStudio();
+
+      bindDynamicEvents();
+    }
+
+    function bindDynamicEvents() {
+      const root = document.getElementById('appRoot');
+
+      root.querySelectorAll('[data-action="go-explore"]').forEach(el => el.addEventListener('click', () => goNav('explore')));
+      root.querySelectorAll('[data-action="go-learn"]').forEach(el => el.addEventListener('click', () => goNav('learn')));
+      root.querySelectorAll('[data-action="go-studio"]').forEach(el => el.addEventListener('click', () => goNav('studio')));
+
+      root.querySelectorAll('[data-explore-tab]').forEach(el => {
+        el.addEventListener('click', () => {
+          state.exploreTab = el.dataset.exploreTab;
+          saveState();
+          render();
+          if (state.exploreTab === 'hn' || state.exploreTab === 'github' || state.exploreTab === 'custom') fetchLiveSource(state.exploreTab, false);
+        });
+      });
+
+      const refreshBtn = root.querySelector('[data-action="refresh-live"]');
+      if (refreshBtn) refreshBtn.addEventListener('click', () => fetchLiveSource(state.exploreTab, true));
+
+      const searchEl = document.getElementById('exploreSearchInput');
+      if (searchEl) {
+        searchEl.addEventListener('input', e => {
+          state.exploreSearch = e.target.value;
+          saveState();
+          render();
+          const nextEl = document.getElementById('exploreSearchInput');
+          if (nextEl) { nextEl.focus(); nextEl.setSelectionRange(nextEl.value.length, nextEl.value.length); }
+        });
+      }
+
+      const conceptSel = document.getElementById('exploreConceptSelect');
+      if (conceptSel) {
+        conceptSel.addEventListener('change', e => {
+          state.exploreConcept = e.target.value;
+          saveState();
+          render();
+        });
+      }
+
+      root.querySelectorAll('[data-open-news]').forEach(el => el.addEventListener('click', () => openNewsModal(el.dataset.openNews)));
+
+      root.querySelectorAll('[data-quick-build]').forEach(el => {
+        el.addEventListener('click', () => {
+          const all = [...liveCache.hn.items, ...liveCache.github.items, ...CURATED_NEWS, ...state.bookmarks];
+          const item = all.find(x => x.id === el.dataset.quickBuild);
+          if (!item) return;
+          if (!state.readNewsIds.includes(item.id)) state.readNewsIds.push(item.id);
+          const cm = conceptMeta(item.conceptId);
+          jumpToStudioFromContext(item.blueprintId || cm.blueprintId, `${item.title}\n${item.summary || ''}`);
+        });
+      });
+
+      root.querySelectorAll('[data-bookmark-news]').forEach(el => {
+        el.addEventListener('click', () => {
+          const all = [...liveCache.hn.items, ...liveCache.github.items, ...CURATED_NEWS, ...state.bookmarks];
+          const item = all.find(x => x.id === el.dataset.bookmarkNews);
+          if (item) toggleBookmark(item);
+        });
+      });
+
+      root.querySelectorAll('[data-select-track]').forEach(el => {
+        el.addEventListener('click', () => {
+          state.learnTrack = el.dataset.selectTrack;
+          saveState();
+          render();
+        });
+      });
+
+      root.querySelectorAll('[data-quiz-choice]').forEach(el => {
+        el.addEventListener('click', () => {
+          const idx = Number(el.dataset.quizChoice);
+          const track = LEARNING_TRACKS.find(t => t.id === state.learnTrack);
+          if (!track) return;
+          state.quizAnswers[track.id] = idx;
+          if (idx === track.quiz.answer && !state.passedTracks.includes(track.id)) {
+            state.passedTracks.push(track.id);
+            showToast('回答正确');
+          }
+          saveState();
+          render();
+        });
+      });
+
+      root.querySelectorAll('[data-quiz-reset]').forEach(el => {
+        el.addEventListener('click', () => {
+          delete state.quizAnswers[el.dataset.quizReset];
+          saveState();
+          render();
+        });
+      });
+
+      root.querySelectorAll('[data-learn-build]').forEach(el => {
+        el.addEventListener('click', () => {
+          const track = LEARNING_TRACKS.find(t => t.id === el.dataset.learnBuild);
+          if (track) jumpToStudioFromContext(track.blueprintId);
+        });
+      });
+
+      const volRange = document.getElementById('simVolRange');
+      if (volRange) volRange.addEventListener('input', e => { state.simVolume = Number(e.target.value); saveState(); render(); });
+      const rateRange = document.getElementById('simRateRange');
+      if (rateRange) rateRange.addEventListener('input', e => { state.simAiRate = Number(e.target.value); saveState(); render(); });
+
+      const ideaArea = document.getElementById('ideaInputArea');
+      if (ideaArea) ideaArea.addEventListener('input', e => { state.ideaInput = e.target.value; saveState(); });
+
+      const matchBtn = root.querySelector('[data-action="match-idea"]');
+      if (matchBtn) matchBtn.addEventListener('click', () => searchIdeaCases(state.ideaInput));
+
+      const ideaBuildBtn = root.querySelector('[data-action="idea-to-builder"]');
+      if (ideaBuildBtn) {
+        ideaBuildBtn.addEventListener('click', () => {
+          const idea = state.ideaInput.trim();
+          const cid = classifyConcept(idea);
+          const cm = conceptMeta(cid);
+          jumpToStudioFromContext(cm.blueprintId, idea || BLUEPRINTS.custom.sampleInput);
+          if (idea) { state.builder.name = idea.slice(0, 18); saveState(); render(); }
+        });
+      }
+
+      root.querySelectorAll('[data-adopt-case]').forEach(el => {
+        el.addEventListener('click', () => {
+          const item = ideaCache.items.find(x => x.id === el.dataset.adoptCase);
+          if (!item) return;
+          const cm = conceptMeta(item.conceptId);
+          const bp = BLUEPRINTS[cm.blueprintId] || BLUEPRINTS['custom'];
+          state.builder = {
+            ...bp,
+            name: (state.ideaInput.trim().slice(0, 16) || bp.name),
+            steps: [...bp.steps]
+          };
+          state.testInput = `我的想法：${state.ideaInput.trim() || bp.name}\n参考案例（${item.channel}）：${item.title}\n${item.summary}`;
+          state.testExtra = bp.sampleExtra;
+          state.lastRunOutput = '';
+          state.studioTab = 'builder';
+          saveState();
+          render();
+          showToast('已将该案例带入工坊');
+        });
+      });
+
+      root.querySelectorAll('[data-case-learn]').forEach(el => {
+        el.addEventListener('click', () => jumpToLearn(el.dataset.caseLearn));
+      });
+
+      root.querySelectorAll('[data-studio-tab]').forEach(el => {
+        el.addEventListener('click', () => {
+          state.studioTab = el.dataset.studioTab;
+          saveState();
+          render();
+        });
+      });
+
+      const bpSel = document.getElementById('blueprintSelect');
+      if (bpSel) {
+        bpSel.addEventListener('change', e => {
+          const bp = BLUEPRINTS[e.target.value];
+          if (!bp) return;
+          state.builder = { ...bp, steps: [...bp.steps] };
+          state.testInput = bp.sampleInput;
+          state.testExtra = bp.sampleExtra;
+          state.lastRunOutput = '';
+          saveState();
+          render();
+        });
+      }
+
+      root.querySelectorAll('[data-bfield]').forEach(el => {
+        const handler = e => {
+          state.builder[e.target.dataset.bfield] = e.target.value;
+          saveState();
+          if (e.target.dataset.bfield === 'name') {
+            const pt = document.getElementById('previewTitle');
+            if (pt) pt.textContent = e.target.value || '预览';
+          }
+          if (e.target.dataset.bfield === 'inputLabel') {
+            const pl = document.querySelector('label[for="testInputArea"]');
+            if (pl) pl.textContent = e.target.value || '核心输入';
+          }
+        };
+        el.addEventListener('input', handler);
+        el.addEventListener('change', handler);
+      });
+
+      root.querySelectorAll('[data-toggle-step]').forEach(el => {
+        el.addEventListener('click', () => {
+          const step = el.dataset.toggleStep;
+          const idx = state.builder.steps.indexOf(step);
+          if (idx >= 0) state.builder.steps.splice(idx, 1);
+          else state.builder.steps.push(step);
+          saveState();
+          render();
+        });
+      });
+
+      const testArea = document.getElementById('testInputArea');
+      if (testArea) testArea.addEventListener('input', e => { state.testInput = e.target.value; saveState(); });
+      const testExtra = document.getElementById('testExtraInput');
+      if (testExtra) testExtra.addEventListener('input', e => { state.testExtra = e.target.value; saveState(); });
+
+      const runBtn = root.querySelector('[data-action="run-test"]');
+      if (runBtn) runBtn.addEventListener('click', runMiniAppTest);
+
+      const copyBtn = root.querySelector('[data-action="copy-prompt"]');
+      if (copyBtn) copyBtn.addEventListener('click', () => copyText(compilePrompt(state.builder, state.testInput, state.testExtra), '已复制 Prompt'));
+
+      root.querySelectorAll('[data-action="export-html"]').forEach(el => el.addEventListener('click', () => exportStandaloneHtml(state.builder)));
+
+      const savePortBtn = root.querySelector('[data-action="save-portfolio"]');
+      if (savePortBtn) savePortBtn.addEventListener('click', saveToPortfolio);
+
+      root.querySelectorAll('[data-open-work]').forEach(el => {
+        el.addEventListener('click', () => {
+          const work = state.portfolio.find(w => w.id === el.dataset.openWork);
+          if (!work) return;
+          state.builder = { ...work, steps: [...(work.steps || [])] };
+          state.studioTab = 'builder';
+          state.lastRunOutput = '';
+          saveState();
+          render();
+        });
+      });
+
+      root.querySelectorAll('[data-export-work]').forEach(el => {
+        el.addEventListener('click', () => {
+          const work = state.portfolio.find(w => w.id === el.dataset.exportWork);
+          if (work) exportStandaloneHtml(work);
+        });
+      });
+
+      root.querySelectorAll('[data-confirm-delete]').forEach(el => {
+        el.addEventListener('click', () => openConfirmDeleteModal(el.dataset.confirmDelete));
+      });
+    }
+
+    document.getElementById('brandBtn').addEventListener('click', () => goNav('home'));
+    document.querySelectorAll('[data-nav]').forEach(btn => btn.addEventListener('click', () => goNav(btn.dataset.nav)));
+    document.getElementById('openSettingsBtn').addEventListener('click', openSettingsModal);
+    document.getElementById('modalBackdrop').addEventListener('click', e => { if (e.target.id === 'modalBackdrop') closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    async function tryAutoLoadLocalDigest() {
+      const url = state.byok.digestUrl || (location.protocol.startsWith('http') ? './data/daily-digest.json' : '');
+      if (!url) return;
+      try {
+        const res = await fetch(url);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data.items) && data.items.length > 0) {
+          liveCache.custom.items = data.items.map(x => ({
+            ...x,
+            conceptId: x.conceptId || classifyConcept(x.title || x.title_en || ''),
+            blueprintId: x.blueprintId || 'news-digest'
+          }));
+          liveCache.custom.updatedAt = (data.updatedAt || '').slice(0, 16).replace('T', ' ') || '已同步';
+          if (state.exploreTab === 'hn' && liveCache.hn.items.length === 0) {
+            state.exploreTab = 'custom';
+          }
+          render();
+        }
+      } catch (e) {
+        // Silently stay on live API / curated archive when daily-digest.json is not deployed yet
+      }
+    }
+
+    render();
+    tryAutoLoadLocalDigest();
+  </script>
+</body>
+</html>
