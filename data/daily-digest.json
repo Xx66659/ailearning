@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:52:51.042188+00:00",
+  "updatedAt": "2026-12-24T00:50:48.055843+00:00",
   "mode": "programmatic-analyzer",
-  "count": 20,
+  "count": 19,
   "items": [
     {
       "id": "gh-1024554267",
       "source": "GitHub",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "title": "NousResearch/hermes-agent",
       "title_en": "NousResearch/hermes-agent",
       "summary": "The agent that grows with you",
@@ -14,7 +14,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 275,507 · Fork 63,049 · Issues 58,207 · Python · NOASSERTION",
+        "metrics": "★ 275,744 · Fork 63,177 · Issues 58,477 · Python · NOASSERTION",
         "stack": [
           "Python",
           "ai",
@@ -23,14 +23,14 @@
           "anthropic"
         ],
         "pros": [
-          "社区验证度极高（★ 275,507 / Fork 63,049），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-23），依赖兼容性风险较低。",
+          "社区验证度极高（★ 275,744 / Fork 63,177），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。",
           "文档含 7 处代码块，示例代码较完整。"
         ],
         "cons": [
           "未检测到明确宽松开源协议，商用前需核查仓库 LICENSE。",
-          "当前积压 58,207 个 Open Issues，部署或升级时可能遇到边界 Bug。"
+          "当前积压 58,477 个 Open Issues，部署或升级时可能遇到边界 Bug。"
         ],
         "takeaways": [
           "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
@@ -50,7 +50,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 122,991 · Fork 11,183 · Issues 244 · Python · MIT",
+        "metrics": "★ 123,219 · Fork 11,202 · Issues 253 · Python · MIT",
         "stack": [
           "Python",
           "agent-infrastructure",
@@ -59,7 +59,7 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 122,991 / Fork 11,183），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 123,219 / Fork 11,202），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
           "文档含 4 处代码块，示例代码较完整。"
@@ -77,7 +77,7 @@
     {
       "id": "gh-1201476594",
       "source": "GitHub",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "title": "career-ops-hq/career-ops",
       "title_en": "career-ops-hq/career-ops",
       "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
@@ -85,7 +85,7 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 90,115 · Fork 16,313 · Issues 852 · JavaScript · MIT",
+        "metrics": "★ 90,296 · Fork 16,339 · Issues 856 · JavaScript · MIT",
         "stack": [
           "JavaScript",
           "agent-skills",
@@ -94,9 +94,9 @@
           "ats"
         ],
         "pros": [
-          "社区验证度极高（★ 90,115 / Fork 16,313），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 90,296 / Fork 16,339），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-23），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
           "文档含 9 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -112,7 +112,7 @@
     {
       "id": "gh-1113573066",
       "source": "GitHub",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "hugohe3/ppt-master",
       "title_en": "hugohe3/ppt-master",
       "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
@@ -120,7 +120,7 @@
       "url": "https://github.com/hugohe3/ppt-master",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 86,297 · Fork 6,640 · Issues 1 · Python · MIT",
+        "metrics": "★ 86,528 · Fork 6,657 · Issues 4 · Python · MIT",
         "stack": [
           "Python",
           "ai-agent",
@@ -129,9 +129,9 @@
           "powerpoint"
         ],
         "pros": [
-          "社区验证度极高（★ 86,297 / Fork 6,640），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 86,528 / Fork 6,657），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-23），依赖兼容性风险较低。",
           "文档含 11 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -155,7 +155,7 @@
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 81,929 · Fork 13,000 · Issues 127 · Python · MIT",
+        "metrics": "★ 81,954 · Fork 13,004 · Issues 127 · Python · MIT",
         "stack": [
           "Python",
           "agent",
@@ -164,7 +164,7 @@
           "claude"
         ],
         "pros": [
-          "社区验证度极高（★ 81,929 / Fork 13,000），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 81,954 / Fork 13,004），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "文档含 12 处代码块，示例代码较完整。"
         ],
@@ -181,7 +181,7 @@
     {
       "id": "gh-1131513930",
       "source": "GitHub",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "ZhuLinsen/daily_stock_analysis",
       "title_en": "ZhuLinsen/daily_stock_analysis",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -189,7 +189,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 78,546 · Fork 60,339 · Issues 60 · Python · MIT",
+        "metrics": "★ 78,641 · Fork 60,370 · Issues 55 · Python · MIT",
         "stack": [
           "Python",
           "a-stock",
@@ -198,9 +198,9 @@
           "desktop-app"
         ],
         "pros": [
-          "社区验证度极高（★ 78,546 / Fork 60,339），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 78,641 / Fork 60,370），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-23），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -224,7 +224,7 @@
       "url": "https://github.com/thedaviddias/Front-End-Checklist",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 75,069 · Fork 6,773 · Issues 34 · MDX · MIT",
+        "metrics": "★ 75,072 · Fork 6,774 · Issues 35 · MDX · MIT",
         "stack": [
           "MDX",
           "ai-agent",
@@ -233,7 +233,7 @@
           "css"
         ],
         "pros": [
-          "社区验证度极高（★ 75,069 / Fork 6,773），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 75,072 / Fork 6,774），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-06），依赖兼容性风险较低。"
         ],
@@ -250,7 +250,7 @@
     {
       "id": "gh-1432967563",
       "source": "GitHub",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "ccch1mneyyy/dsh-Go",
       "title_en": "ccch1mneyyy/dsh-Go",
       "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -258,7 +258,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 70,405 · Fork 2,646 · Issues 1,977 · Dart · AGPL-3.0",
+        "metrics": "★ 71,550 · Fork 2,720 · Issues 2,021 · Dart · AGPL-3.0",
         "stack": [
           "Dart",
           "ai-agent",
@@ -267,8 +267,8 @@
           "coding-agent"
         ],
         "pros": [
-          "社区验证度极高（★ 70,405 / Fork 2,646），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-22），依赖兼容性风险较低。"
+          "社区验证度极高（★ 71,550 / Fork 2,720），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-23），依赖兼容性风险较低。"
         ],
         "cons": [
           "协议为 AGPL-3.0，若闭源商用需注意传染性条款限制。"
@@ -281,14 +281,45 @@
       }
     },
     {
+      "id": "hn-51027464",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "title": "Ask HN: Any purely vibe-coded product reached 1M MAU?",
+      "title_en": "Ask HN: Any purely vibe-coded product reached 1M MAU?",
+      "summary": "3 赞 · 0 讨论",
+      "summary_en": "3 points · 0 comments",
+      "points": 3,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51027464",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-23",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "3 points · 0 comments"
+      }
+    },
+    {
       "id": "hn-51012583",
       "source": "Hacker News",
       "date": "2026-12-22",
       "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
       "title_en": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
+      "summary": "3 赞 · 0 讨论",
+      "summary_en": "3 points · 0 comments",
+      "points": 3,
       "comments": 0,
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "conceptId": "model",
@@ -299,7 +330,7 @@
           "Hacker News"
         ],
         "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
+          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
         ],
         "cons": [
           "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
@@ -308,7 +339,7 @@
           "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "1 points · 0 comments"
+        "readmeExcerpt": "3 points · 0 comments"
       }
     },
     {
@@ -348,9 +379,9 @@
       "date": "2026-12-21",
       "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
       "title_en": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-      "summary": "2 赞 · 0 讨论",
-      "summary_en": "2 points · 0 comments",
-      "points": 2,
+      "summary": "3 赞 · 0 讨论",
+      "summary_en": "3 points · 0 comments",
+      "points": 3,
       "comments": 0,
       "url": "https://poros-mcp.vercel.app/",
       "conceptId": "agent",
@@ -361,7 +392,7 @@
           "Hacker News"
         ],
         "pros": [
-          "一线开发者即时分享（2 赞 / 0 评），适合早期跟踪动向。"
+          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
         ],
         "cons": [
           "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
@@ -370,7 +401,7 @@
           "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "2 points · 0 comments"
+        "readmeExcerpt": "3 points · 0 comments"
       }
     },
     {
@@ -436,48 +467,17 @@
       }
     },
     {
-      "id": "hn-50957580",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "title": "As a swe what do you do in a year?",
-      "title_en": "As a swe what do you do in a year?",
-      "summary": "1 赞 · 4 讨论",
-      "summary_en": "1 points · 4 comments",
-      "points": 1,
-      "comments": 4,
-      "url": "https://news.ycombinator.com/item?id=50957580",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "Hacker News · 主题：MODEL · 2026-12-18",
-        "stack": [
-          "MODEL",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（1 赞 / 4 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "1 points · 4 comments"
-      }
-    },
-    {
-      "id": "hf-2612.34022",
+      "id": "hf-2612.15424",
       "source": "HF Daily Papers",
-      "date": "2026-12-20",
-      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
-      "title_en": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
-      "summary": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual exper",
-      "summary_en": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual exper",
-      "url": "https://huggingface.co/papers/2612.34022",
+      "date": "2026-12-08",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "title_en": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, th",
+      "summary_en": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, th",
+      "url": "https://huggingface.co/papers/2612.15424",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-20",
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-08",
         "stack": [
           "AGENT",
           "HF Daily Papers"
@@ -492,23 +492,23 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual exper"
+        "readmeExcerpt": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, th"
       }
     },
     {
-      "id": "hf-2612.32299",
+      "id": "hf-2612.37124",
       "source": "HF Daily Papers",
-      "date": "2026-12-18",
-      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "title_en": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "summary": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across ",
-      "summary_en": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across ",
-      "url": "https://huggingface.co/papers/2612.32299",
-      "conceptId": "model",
+      "date": "2026-12-21",
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "title_en": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop sear",
+      "summary_en": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop sear",
+      "url": "https://huggingface.co/papers/2612.37124",
+      "conceptId": "agent",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-18",
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-21",
         "stack": [
-          "MODEL",
+          "AGENT",
           "HF Daily Papers"
         ],
         "pros": [
@@ -519,49 +519,20 @@
         ],
         "takeaways": [
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across "
+        "readmeExcerpt": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop sear"
       }
     },
     {
-      "id": "hf-2612.35377",
-      "source": "HF Daily Papers",
-      "date": "2026-11-06",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "title_en": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "summary": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driv",
-      "summary_en": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driv",
-      "url": "https://huggingface.co/papers/2612.35377",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-11-06",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driv"
-      }
-    },
-    {
-      "id": "hf-2612.34617",
+      "id": "hf-2612.35528",
       "source": "HF Daily Papers",
       "date": "2026-12-20",
-      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "title_en": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "summary": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserv",
-      "summary_en": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserv",
-      "url": "https://huggingface.co/papers/2612.34617",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "title_en": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world ",
+      "summary_en": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world ",
+      "url": "https://huggingface.co/papers/2612.35528",
       "conceptId": "model",
       "analysis": {
         "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-20",
@@ -579,21 +550,21 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserv"
+        "readmeExcerpt": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world "
       }
     },
     {
-      "id": "hf-2612.31735",
+      "id": "hf-2612.23584",
       "source": "HF Daily Papers",
-      "date": "2026-12-17",
-      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
-      "title_en": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
-      "summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national i",
-      "summary_en": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national i",
-      "url": "https://huggingface.co/papers/2612.31735",
+      "date": "2026-12-19",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "title_en": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "summary": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is",
+      "summary_en": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is",
+      "url": "https://huggingface.co/papers/2612.23584",
       "conceptId": "model",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-17",
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-19",
         "stack": [
           "MODEL",
           "HF Daily Papers"
@@ -608,24 +579,24 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national i"
+        "readmeExcerpt": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is"
       }
     },
     {
-      "id": "arxiv-3264556356940286067",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-23",
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "title_en": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "summary": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, howev",
-      "summary_en": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, howev",
-      "url": "https://arxiv.org/abs/2612.31364",
+      "id": "hf-2612.32866",
+      "source": "HF Daily Papers",
+      "date": "2026-12-19",
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "title_en": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that",
+      "summary_en": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that",
+      "url": "https://huggingface.co/papers/2612.32866",
       "conceptId": "model",
       "analysis": {
-        "metrics": "arXiv cs.AI · 主题：MODEL · 2026-12-23",
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-19",
         "stack": [
           "MODEL",
-          "arXiv cs.AI"
+          "HF Daily Papers"
         ],
         "pros": [
           "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
@@ -637,7 +608,7 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, howev"
+        "readmeExcerpt": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that"
       }
     }
   ]
