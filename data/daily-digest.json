@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T00:51:22.182713+00:00",
+  "updatedAt": "2026-12-26T00:50:36.234491+00:00",
   "mode": "programmatic-analyzer",
   "count": 20,
   "items": [
     {
       "id": "gh-1024554267",
       "source": "GitHub",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "title": "NousResearch/hermes-agent",
       "title_en": "NousResearch/hermes-agent",
       "summary": "The agent that grows with you",
@@ -14,7 +14,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 275,988 · Fork 63,294 · Issues 58,912 · Python · NOASSERTION",
+        "metrics": "★ 276,233 · Fork 63,401 · Issues 59,043 · Python · NOASSERTION",
         "stack": [
           "Python",
           "ai",
@@ -23,14 +23,14 @@
           "anthropic"
         ],
         "pros": [
-          "社区验证度极高（★ 275,988 / Fork 63,294），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-25），依赖兼容性风险较低。",
+          "社区验证度极高（★ 276,233 / Fork 63,401），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-26），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。",
           "文档含 7 处代码块，示例代码较完整。"
         ],
         "cons": [
           "未检测到明确宽松开源协议，商用前需核查仓库 LICENSE。",
-          "当前积压 58,912 个 Open Issues，部署或升级时可能遇到边界 Bug。"
+          "当前积压 59,043 个 Open Issues，部署或升级时可能遇到边界 Bug。"
         ],
         "takeaways": [
           "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
@@ -50,7 +50,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 123,436 · Fork 11,231 · Issues 261 · Python · MIT",
+        "metrics": "★ 123,647 · Fork 11,261 · Issues 265 · Python · MIT",
         "stack": [
           "Python",
           "agent-infrastructure",
@@ -59,7 +59,7 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 123,436 / Fork 11,231），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 123,647 / Fork 11,261），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
           "文档含 4 处代码块，示例代码较完整。"
@@ -85,7 +85,7 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 90,498 · Fork 16,354 · Issues 892 · JavaScript · MIT",
+        "metrics": "★ 90,644 · Fork 16,378 · Issues 947 · JavaScript · MIT",
         "stack": [
           "JavaScript",
           "agent-skills",
@@ -94,7 +94,7 @@
           "ats"
         ],
         "pros": [
-          "社区验证度极高（★ 90,498 / Fork 16,354），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 90,644 / Fork 16,378），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
           "文档含 9 处代码块，示例代码较完整。"
@@ -112,7 +112,7 @@
     {
       "id": "gh-1140843380",
       "source": "GitHub",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "mvanhorn/last30days-skill",
       "title_en": "mvanhorn/last30days-skill",
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -120,7 +120,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 87,363 · Fork 7,768 · Issues 43 · Python · MIT",
+        "metrics": "★ 87,605 · Fork 7,794 · Issues 49 · Python · MIT",
         "stack": [
           "Python",
           "agent-skills",
@@ -129,9 +129,9 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 87,363 / Fork 7,768），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 87,605 / Fork 7,794），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-25），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -147,7 +147,7 @@
     {
       "id": "gh-1113573066",
       "source": "GitHub",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "hugohe3/ppt-master",
       "title_en": "hugohe3/ppt-master",
       "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
@@ -155,7 +155,7 @@
       "url": "https://github.com/hugohe3/ppt-master",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 86,741 · Fork 6,663 · Issues 2 · Python · MIT",
+        "metrics": "★ 86,893 · Fork 6,671 · Issues 2 · Python · MIT",
         "stack": [
           "Python",
           "ai-agent",
@@ -164,9 +164,9 @@
           "powerpoint"
         ],
         "pros": [
-          "社区验证度极高（★ 86,741 / Fork 6,663），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 86,893 / Fork 6,671），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-25），依赖兼容性风险较低。",
           "文档含 11 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -190,7 +190,7 @@
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 82,001 · Fork 13,003 · Issues 127 · Python · MIT",
+        "metrics": "★ 82,042 · Fork 13,009 · Issues 133 · Python · MIT",
         "stack": [
           "Python",
           "agent",
@@ -199,7 +199,7 @@
           "claude"
         ],
         "pros": [
-          "社区验证度极高（★ 82,001 / Fork 13,003），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 82,042 / Fork 13,009），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "文档含 12 处代码块，示例代码较完整。"
         ],
@@ -216,7 +216,7 @@
     {
       "id": "gh-1131513930",
       "source": "GitHub",
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "title": "ZhuLinsen/daily_stock_analysis",
       "title_en": "ZhuLinsen/daily_stock_analysis",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -224,7 +224,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 78,712 · Fork 60,396 · Issues 64 · Python · MIT",
+        "metrics": "★ 78,751 · Fork 60,401 · Issues 56 · Python · MIT",
         "stack": [
           "Python",
           "a-stock",
@@ -233,9 +233,9 @@
           "desktop-app"
         ],
         "pros": [
-          "社区验证度极高（★ 78,712 / Fork 60,396），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 78,751 / Fork 60,401），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-23），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-26），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -259,7 +259,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 75,360 · Fork 3,099 · Issues 2,065 · Dart · AGPL-3.0",
+        "metrics": "★ 77,643 · Fork 3,223 · Issues 2,149 · Dart · AGPL-3.0",
         "stack": [
           "Dart",
           "ai-agent",
@@ -268,7 +268,7 @@
           "coding-agent"
         ],
         "pros": [
-          "社区验证度极高（★ 75,360 / Fork 3,099），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 77,643 / Fork 3,223），生态资料与踩坑案例丰富。",
           "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。"
         ],
         "cons": [
@@ -282,19 +282,50 @@
       }
     },
     {
-      "id": "hn-51039976",
+      "id": "hn-51050148",
       "source": "Hacker News",
-      "date": "2026-12-24",
-      "title": "Show HN: Stylus – agentic vector graphics editor",
-      "title_en": "Show HN: Stylus – agentic vector graphics editor",
+      "date": "2026-12-25",
+      "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
+      "title_en": "Askx – All your LLM subscription in a single Customizable AI Harness",
       "summary": "1 赞 · 0 讨论",
       "summary_en": "1 points · 0 comments",
       "points": 1,
       "comments": 0,
-      "url": "https://stylus.dev/",
+      "url": "https://news.ycombinator.com/item?id=51050148",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-25",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "1 points · 0 comments"
+      }
+    },
+    {
+      "id": "hn-51048790",
+      "source": "Hacker News",
+      "date": "2026-12-25",
+      "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+      "title_en": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+      "summary": "1 赞 · 0 讨论",
+      "summary_en": "1 points · 0 comments",
+      "points": 1,
+      "comments": 0,
+      "url": "https://github.com/rgcglobalnetservices/agentvitrina",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-24",
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-25",
         "stack": [
           "AGENT",
           "Hacker News"
@@ -310,6 +341,37 @@
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
         "readmeExcerpt": "1 points · 0 comments"
+      }
+    },
+    {
+      "id": "hn-51039976",
+      "source": "Hacker News",
+      "date": "2026-12-24",
+      "title": "Show HN: Stylus – agentic vector graphics editor",
+      "title_en": "Show HN: Stylus – agentic vector graphics editor",
+      "summary": "2 赞 · 0 讨论",
+      "summary_en": "2 points · 0 comments",
+      "points": 2,
+      "comments": 0,
+      "url": "https://stylus.dev/",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-24",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（2 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "2 points · 0 comments"
       }
     },
     {
@@ -406,76 +468,72 @@
       }
     },
     {
-      "id": "hn-51003583",
-      "source": "Hacker News",
-      "date": "2026-12-22",
-      "title": "The Fusion of LLMs and Formal Methods for Trustworthy AI Agents (2024)",
-      "title_en": "The Fusion of LLMs and Formal Methods for Trustworthy AI Agents (2024)",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
-      "comments": 0,
-      "url": "https://arxiv.org/abs/2412.06512",
-      "conceptId": "agent",
+      "id": "hf-2612.41052",
+      "source": "HF Daily Papers",
+      "date": "2026-12-23",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "title_en": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier sh",
+      "summary_en": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier sh",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "conceptId": "rag",
       "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-22",
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-23",
         "stack": [
-          "AGENT",
-          "Hacker News"
+          "RAG",
+          "HF Daily Papers"
         ],
         "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
         ],
         "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
         ],
         "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
         ],
-        "readmeExcerpt": "1 points · 0 comments"
+        "readmeExcerpt": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier sh"
       }
     },
     {
-      "id": "hn-50994446",
-      "source": "Hacker News",
-      "date": "2026-12-21",
-      "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-      "title_en": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-      "summary": "3 赞 · 0 讨论",
-      "summary_en": "3 points · 0 comments",
-      "points": 3,
-      "comments": 0,
-      "url": "https://poros-mcp.vercel.app/",
-      "conceptId": "agent",
+      "id": "hf-2507.14503",
+      "source": "HF Daily Papers",
+      "date": "2026-12-23",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "title_en": "Knowledge Distillation as Conditional Generation",
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformu",
+      "summary_en": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformu",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "conceptId": "rag",
       "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-21",
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-23",
         "stack": [
-          "AGENT",
-          "Hacker News"
+          "RAG",
+          "HF Daily Papers"
         ],
         "pros": [
-          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
         ],
         "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
         ],
         "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
         ],
-        "readmeExcerpt": "3 points · 0 comments"
+        "readmeExcerpt": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformu"
       }
     },
     {
-      "id": "hf-2612.39594",
+      "id": "hf-2612.38130",
       "source": "HF Daily Papers",
       "date": "2026-12-22",
-      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "title_en": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_",
-      "summary_en": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_",
-      "url": "https://huggingface.co/papers/2612.39594",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "title_en": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules",
+      "summary_en": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules",
+      "url": "https://huggingface.co/papers/2612.38130",
       "conceptId": "model",
       "analysis": {
         "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-22",
@@ -493,23 +551,23 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_"
+        "readmeExcerpt": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules"
       }
     },
     {
-      "id": "hf-2612.39608",
+      "id": "hf-2612.41450",
       "source": "HF Daily Papers",
-      "date": "2026-12-22",
-      "title": "Polyphase Looped Language Models",
-      "title_en": "Polyphase Looped Language Models",
-      "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent s",
-      "summary_en": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent s",
-      "url": "https://huggingface.co/papers/2612.39608",
-      "conceptId": "model",
+      "date": "2026-12-23",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a p",
+      "summary_en": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a p",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "conceptId": "agent",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-22",
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-23",
         "stack": [
-          "MODEL",
+          "AGENT",
           "HF Daily Papers"
         ],
         "pros": [
@@ -520,54 +578,25 @@
         ],
         "takeaways": [
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent s"
+        "readmeExcerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a p"
       }
     },
     {
-      "id": "hf-2612.37874",
-      "source": "HF Daily Papers",
-      "date": "2026-12-21",
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "title_en": "Neural Cellular Automata for Combinatorial Optimization",
-      "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space ",
-      "summary_en": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space ",
-      "url": "https://huggingface.co/papers/2612.37874",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-21",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space "
-      }
-    },
-    {
-      "id": "hf-2612.35372",
+      "id": "hf-2612.34295",
       "source": "HF Daily Papers",
       "date": "2026-12-20",
-      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-      "title_en": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-      "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unifi",
-      "summary_en": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unifi",
-      "url": "https://huggingface.co/papers/2612.35372",
-      "conceptId": "model",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "title_en": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert eval",
+      "summary_en": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert eval",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "conceptId": "rag",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-20",
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-20",
         "stack": [
-          "MODEL",
+          "RAG",
           "HF Daily Papers"
         ],
         "pros": [
@@ -578,44 +607,15 @@
         ],
         "takeaways": [
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
         ],
-        "readmeExcerpt": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unifi"
+        "readmeExcerpt": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert eval"
       }
     },
     {
-      "id": "hf-2612.28568",
-      "source": "HF Daily Papers",
-      "date": "2026-12-16",
-      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "title_en": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed ",
-      "summary_en": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed ",
-      "url": "https://huggingface.co/papers/2612.28568",
-      "conceptId": "prompt",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：PROMPT · 2026-12-16",
-        "stack": [
-          "PROMPT",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "提炼其可复用的角色、输入槽位与输出格式模板。"
-        ],
-        "readmeExcerpt": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed "
-      }
-    },
-    {
-      "id": "arxiv-8253240824954964418",
+      "id": "arxiv-1910656643812324925",
       "source": "arXiv cs.AI",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "title": "(Why) Are AI Models Dishonest?",
       "title_en": "(Why) Are AI Models Dishonest?",
       "summary": "arXiv:2612.37768v1 Announce Type: new \nAbstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leav",
@@ -623,7 +623,7 @@
       "url": "https://arxiv.org/abs/2612.37768",
       "conceptId": "model",
       "analysis": {
-        "metrics": "arXiv cs.AI · 主题：MODEL · 2026-12-25",
+        "metrics": "arXiv cs.AI · 主题：MODEL · 2026-12-26",
         "stack": [
           "MODEL",
           "arXiv cs.AI"
