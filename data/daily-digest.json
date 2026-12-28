@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T00:47:56.434338+00:00",
+  "updatedAt": "2026-12-28T00:52:18.544390+00:00",
   "mode": "programmatic-analyzer",
-  "count": 20,
+  "count": 19,
   "items": [
     {
       "id": "gh-1024554267",
       "source": "GitHub",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "title": "NousResearch/hermes-agent",
       "title_en": "NousResearch/hermes-agent",
       "summary": "The agent that grows with you",
@@ -14,7 +14,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 276,456 · Fork 63,487 · Issues 59,186 · Python · NOASSERTION",
+        "metrics": "★ 276,697 · Fork 63,586 · Issues 59,432 · Python · NOASSERTION",
         "stack": [
           "Python",
           "ai",
@@ -23,14 +23,14 @@
           "anthropic"
         ],
         "pros": [
-          "社区验证度极高（★ 276,456 / Fork 63,487），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-27），依赖兼容性风险较低。",
+          "社区验证度极高（★ 276,697 / Fork 63,586），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-28），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。",
           "文档含 7 处代码块，示例代码较完整。"
         ],
         "cons": [
           "未检测到明确宽松开源协议，商用前需核查仓库 LICENSE。",
-          "当前积压 59,186 个 Open Issues，部署或升级时可能遇到边界 Bug。"
+          "当前积压 59,432 个 Open Issues，部署或升级时可能遇到边界 Bug。"
         ],
         "takeaways": [
           "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
@@ -50,7 +50,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 125,154 · Fork 11,362 · Issues 274 · Python · MIT",
+        "metrics": "★ 126,706 · Fork 11,478 · Issues 293 · Python · MIT",
         "stack": [
           "Python",
           "agent-infrastructure",
@@ -59,7 +59,7 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 125,154 / Fork 11,362），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 126,706 / Fork 11,478），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-24），依赖兼容性风险较低。",
           "文档含 4 处代码块，示例代码较完整。"
@@ -77,7 +77,7 @@
     {
       "id": "gh-1201476594",
       "source": "GitHub",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "title": "career-ops-hq/career-ops",
       "title_en": "career-ops-hq/career-ops",
       "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
@@ -85,7 +85,7 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 90,839 · Fork 16,401 · Issues 926 · JavaScript · MIT",
+        "metrics": "★ 91,029 · Fork 16,415 · Issues 869 · JavaScript · MIT",
         "stack": [
           "JavaScript",
           "agent-skills",
@@ -94,9 +94,9 @@
           "ats"
         ],
         "pros": [
-          "社区验证度极高（★ 90,839 / Fork 16,401），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 91,029 / Fork 16,415），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-27），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-28），依赖兼容性风险较低。",
           "文档含 9 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -112,7 +112,7 @@
     {
       "id": "gh-1140843380",
       "source": "GitHub",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "title": "mvanhorn/last30days-skill",
       "title_en": "mvanhorn/last30days-skill",
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -120,7 +120,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 87,864 · Fork 7,806 · Issues 56 · Python · MIT",
+        "metrics": "★ 88,143 · Fork 7,833 · Issues 62 · Python · MIT",
         "stack": [
           "Python",
           "agent-skills",
@@ -129,9 +129,9 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 87,864 / Fork 7,806），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 88,143 / Fork 7,833），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-26），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-27），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -147,7 +147,7 @@
     {
       "id": "gh-1113573066",
       "source": "GitHub",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "title": "hugohe3/ppt-master",
       "title_en": "hugohe3/ppt-master",
       "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
@@ -155,7 +155,7 @@
       "url": "https://github.com/hugohe3/ppt-master",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 87,040 · Fork 6,686 · Issues 9 · Python · MIT",
+        "metrics": "★ 87,227 · Fork 6,693 · Issues 2 · Python · MIT",
         "stack": [
           "Python",
           "ai-agent",
@@ -164,9 +164,9 @@
           "powerpoint"
         ],
         "pros": [
-          "社区验证度极高（★ 87,040 / Fork 6,686），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 87,227 / Fork 6,693），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-26），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-27），依赖兼容性风险较低。",
           "文档含 11 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -190,7 +190,7 @@
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 82,069 · Fork 13,012 · Issues 137 · Python · MIT",
+        "metrics": "★ 82,094 · Fork 13,018 · Issues 137 · Python · MIT",
         "stack": [
           "Python",
           "agent",
@@ -199,7 +199,7 @@
           "claude"
         ],
         "pros": [
-          "社区验证度极高（★ 82,069 / Fork 13,012），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 82,094 / Fork 13,018），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "文档含 12 处代码块，示例代码较完整。"
         ],
@@ -216,7 +216,7 @@
     {
       "id": "gh-1432967563",
       "source": "GitHub",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "title": "ccch1mneyyy/dsh-Go",
       "title_en": "ccch1mneyyy/dsh-Go",
       "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -224,7 +224,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 79,951 · Fork 3,337 · Issues 2,201 · Dart · AGPL-3.0",
+        "metrics": "★ 81,816 · Fork 3,403 · Issues 2,188 · Dart · AGPL-3.0",
         "stack": [
           "Dart",
           "ai-agent",
@@ -233,8 +233,8 @@
           "coding-agent"
         ],
         "pros": [
-          "社区验证度极高（★ 79,951 / Fork 3,337），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-26），依赖兼容性风险较低。"
+          "社区验证度极高（★ 81,816 / Fork 3,403），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-27），依赖兼容性风险较低。"
         ],
         "cons": [
           "协议为 AGPL-3.0，若闭源商用需注意传染性条款限制。"
@@ -257,7 +257,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 78,815 · Fork 60,428 · Issues 52 · Python · MIT",
+        "metrics": "★ 78,877 · Fork 60,439 · Issues 49 · Python · MIT",
         "stack": [
           "Python",
           "a-stock",
@@ -266,7 +266,7 @@
           "desktop-app"
         ],
         "pros": [
-          "社区验证度极高（★ 78,815 / Fork 60,428），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 78,877 / Fork 60,439），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-27），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
@@ -282,14 +282,138 @@
       }
     },
     {
+      "id": "hn-51075714",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "title": "Show HN: Free your agent out of its sandbox CTF",
+      "title_en": "Show HN: Free your agent out of its sandbox CTF",
+      "summary": "1 赞 · 4 讨论",
+      "summary_en": "1 points · 4 comments",
+      "points": 1,
+      "comments": 4,
+      "url": "https://escape.tenetsecurity.ai/",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-27",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（1 赞 / 4 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "1 points · 4 comments"
+      }
+    },
+    {
+      "id": "hn-51073954",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "title": "Ask HN: What software is made by humans?",
+      "title_en": "Ask HN: What software is made by humans?",
+      "summary": "58 赞 · 68 讨论",
+      "summary_en": "58 points · 68 comments",
+      "points": 58,
+      "comments": 68,
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-27",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "社区讨论热度高（58 赞 / 68 评），通常代表真实工程痛点。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "58 points · 68 comments"
+      }
+    },
+    {
+      "id": "hn-51070732",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "title_en": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "summary": "3 赞 · 0 讨论",
+      "summary_en": "3 points · 0 comments",
+      "points": 3,
+      "comments": 0,
+      "url": "https://github.com/rockpunkgod/coevon",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-27",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "3 points · 0 comments"
+      }
+    },
+    {
+      "id": "hn-51070240",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "title": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
+      "title_en": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
+      "summary": "2 赞 · 2 讨论",
+      "summary_en": "2 points · 2 comments",
+      "points": 2,
+      "comments": 2,
+      "url": "https://unitysvc.com/",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2026-12-27",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（2 赞 / 2 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "2 points · 2 comments"
+      }
+    },
+    {
       "id": "hn-51068497",
       "source": "Hacker News",
       "date": "2026-12-27",
       "title": "Show HN: StartScreen – share your vibe coded games",
       "title_en": "Show HN: StartScreen – share your vibe coded games",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
+      "summary": "5 赞 · 0 讨论",
+      "summary_en": "5 points · 0 comments",
+      "points": 5,
       "comments": 0,
       "url": "https://startscreen.gg/",
       "conceptId": "model",
@@ -300,7 +424,7 @@
           "Hacker News"
         ],
         "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
+          "一线开发者即时分享（5 赞 / 0 评），适合早期跟踪动向。"
         ],
         "cons": [
           "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
@@ -309,7 +433,7 @@
           "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "1 points · 0 comments"
+        "readmeExcerpt": "5 points · 0 comments"
       }
     },
     {
@@ -341,130 +465,6 @@
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
         "readmeExcerpt": "2 points · 0 comments"
-      }
-    },
-    {
-      "id": "hn-51050148",
-      "source": "Hacker News",
-      "date": "2026-12-25",
-      "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
-      "title_en": "Askx – All your LLM subscription in a single Customizable AI Harness",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=51050148",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "Hacker News · 主题：MODEL · 2026-12-25",
-        "stack": [
-          "MODEL",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "1 points · 0 comments"
-      }
-    },
-    {
-      "id": "hn-51048790",
-      "source": "Hacker News",
-      "date": "2026-12-25",
-      "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
-      "title_en": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
-      "comments": 0,
-      "url": "https://github.com/rgcglobalnetservices/agentvitrina",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-25",
-        "stack": [
-          "AGENT",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
-        ],
-        "readmeExcerpt": "1 points · 0 comments"
-      }
-    },
-    {
-      "id": "hn-51039976",
-      "source": "Hacker News",
-      "date": "2026-12-24",
-      "title": "Show HN: Stylus – agentic vector graphics editor",
-      "title_en": "Show HN: Stylus – agentic vector graphics editor",
-      "summary": "2 赞 · 0 讨论",
-      "summary_en": "2 points · 0 comments",
-      "points": 2,
-      "comments": 0,
-      "url": "https://stylus.dev/",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-24",
-        "stack": [
-          "AGENT",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（2 赞 / 0 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
-        ],
-        "readmeExcerpt": "2 points · 0 comments"
-      }
-    },
-    {
-      "id": "hn-51039415",
-      "source": "Hacker News",
-      "date": "2026-12-24",
-      "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
-      "title_en": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
-      "summary": "1 赞 · 2 讨论",
-      "summary_en": "1 points · 2 comments",
-      "points": 1,
-      "comments": 2,
-      "url": "https://news.ycombinator.com/item?id=51039415",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "Hacker News · 主题：MODEL · 2026-12-24",
-        "stack": [
-          "MODEL",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（1 赞 / 2 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "1 points · 2 comments"
       }
     },
     {
@@ -610,35 +610,6 @@
           "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
         ],
         "readmeExcerpt": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert eval"
-      }
-    },
-    {
-      "id": "arxiv-4802563490041971190",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-27",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "title_en": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its traini",
-      "summary_en": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its traini",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "arXiv cs.AI · 主题：AGENT · 2026-12-27",
-        "stack": [
-          "AGENT",
-          "arXiv cs.AI"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
-        ],
-        "readmeExcerpt": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its traini"
       }
     }
   ]
