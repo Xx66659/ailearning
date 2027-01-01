@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T00:47:48.770063+00:00",
+  "updatedAt": "2027-01-01T00:52:29.272935+00:00",
   "mode": "programmatic-analyzer",
   "count": 19,
   "items": [
     {
       "id": "gh-1024554267",
       "source": "GitHub",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "NousResearch/hermes-agent",
       "title_en": "NousResearch/hermes-agent",
       "summary": "The agent that grows with you",
@@ -14,7 +14,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 278,224 · Fork 63,951 · Issues 57,990 · Python · NOASSERTION",
+        "metrics": "★ 278,578 · Fork 64,044 · Issues 56,825 · Python · NOASSERTION",
         "stack": [
           "Python",
           "ai",
@@ -23,14 +23,14 @@
           "anthropic"
         ],
         "pros": [
-          "社区验证度极高（★ 278,224 / Fork 63,951），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
+          "社区验证度极高（★ 278,578 / Fork 64,044），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。",
           "文档含 7 处代码块，示例代码较完整。"
         ],
         "cons": [
           "未检测到明确宽松开源协议，商用前需核查仓库 LICENSE。",
-          "当前积压 57,990 个 Open Issues，部署或升级时可能遇到边界 Bug。"
+          "当前积压 56,825 个 Open Issues，部署或升级时可能遇到边界 Bug。"
         ],
         "takeaways": [
           "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
@@ -50,7 +50,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 131,248 · Fork 11,768 · Issues 329 · Python · MIT",
+        "metrics": "★ 131,775 · Fork 11,822 · Issues 337 · Python · MIT",
         "stack": [
           "Python",
           "agent-infrastructure",
@@ -59,7 +59,7 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 131,248 / Fork 11,768），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 131,775 / Fork 11,822），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-28），依赖兼容性风险较低。",
           "文档含 4 处代码块，示例代码较完整。"
@@ -77,7 +77,7 @@
     {
       "id": "gh-1201476594",
       "source": "GitHub",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "career-ops-hq/career-ops",
       "title_en": "career-ops-hq/career-ops",
       "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
@@ -85,7 +85,7 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 91,795 · Fork 16,531 · Issues 908 · JavaScript · MIT",
+        "metrics": "★ 92,022 · Fork 16,577 · Issues 932 · JavaScript · MIT",
         "stack": [
           "JavaScript",
           "agent-skills",
@@ -94,9 +94,9 @@
           "ats"
         ],
         "pros": [
-          "社区验证度极高（★ 91,795 / Fork 16,531），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 92,022 / Fork 16,577），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
           "文档含 9 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -106,13 +106,13 @@
           "主要语言为 JavaScript，可沿 README 的 npm/pnpm 命令跑通最小 Demo。",
           "核心标签：agent-skills, ai-agent, ai-job-search, ats, career-ops，可按这些关键词横向对比同类项目。"
         ],
-        "readmeExcerpt": "The open-source AI job search agent.\n\n\n  English |\n  Español |\n  Deutsch |\n  Français |\n  Português (Brasil) |\n  한국어 |\n  日本語 |\n  简体中文 |\n  繁體中文 |\n  Українська |\n  Русский |\n  Polski |\n  Dansk |\n  Norsk (bokmål) |\n  தமிழ் |\n  العربية |\n  हिन्दी |\n  Türkçe |\n  Tiếng Việt |\n  Bahasa Indonesia\n\n\n\nNew in 2.0 · the career-ops Map. Your scan can now search millions of job postings from tens of thousands of companies. Watch it (33&nbsp;s)\n\n\nhttps://github.com/user-attachments/assets/17bd24de-0932-47be-be"
+        "readmeExcerpt": "The open-source AI job search agent.\n\n\n  English |\n  Español |\n  Deutsch |\n  Français |\n  Português (Brasil) |\n  한국어 |\n  日本語 |\n  简体中文 |\n  繁體中文 |\n  Українська |\n  Русский |\n  Polski |\n  Dansk |\n  Norsk (bokmål) |\n  தமிழ் |\n  العربية |\n  فارسی |\n  हिन्दी |\n  Türkçe |\n  Tiếng Việt |\n  Bahasa Indonesia\n\n\n\nNew in 2.0 · the career-ops Map. Your scan can now search millions of job postings from tens of thousands of companies. Watch it (33&nbsp;s)\n\n\nhttps://github.com/user-attachments/assets/17bd24de-09"
       }
     },
     {
       "id": "gh-1140843380",
       "source": "GitHub",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "mvanhorn/last30days-skill",
       "title_en": "mvanhorn/last30days-skill",
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -120,7 +120,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 89,037 · Fork 7,923 · Issues 17 · Python · MIT",
+        "metrics": "★ 89,190 · Fork 7,959 · Issues 38 · Python · MIT",
         "stack": [
           "Python",
           "agent-skills",
@@ -129,9 +129,9 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 89,037 / Fork 7,923），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 89,190 / Fork 7,959），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-30），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -147,7 +147,7 @@
     {
       "id": "gh-1113573066",
       "source": "GitHub",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "hugohe3/ppt-master",
       "title_en": "hugohe3/ppt-master",
       "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
@@ -155,7 +155,7 @@
       "url": "https://github.com/hugohe3/ppt-master",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 87,802 · Fork 6,733 · Issues 2 · Python · MIT",
+        "metrics": "★ 87,946 · Fork 6,744 · Issues 2 · Python · MIT",
         "stack": [
           "Python",
           "ai-agent",
@@ -164,9 +164,9 @@
           "powerpoint"
         ],
         "pros": [
-          "社区验证度极高（★ 87,802 / Fork 6,733），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 87,946 / Fork 6,744），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-30），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
           "文档含 11 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -182,7 +182,7 @@
     {
       "id": "gh-1432967563",
       "source": "GitHub",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "ccch1mneyyy/dsh-Go",
       "title_en": "ccch1mneyyy/dsh-Go",
       "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -190,7 +190,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 86,055 · Fork 3,553 · Issues 2,279 · Dart · AGPL-3.0",
+        "metrics": "★ 87,353 · Fork 3,597 · Issues 2,309 · Dart · AGPL-3.0",
         "stack": [
           "Dart",
           "ai-agent",
@@ -199,8 +199,8 @@
           "coding-agent"
         ],
         "pros": [
-          "社区验证度极高（★ 86,055 / Fork 3,553），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-30），依赖兼容性风险较低。",
+          "社区验证度极高（★ 87,353 / Fork 3,597），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
           "文档含 3 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -224,7 +224,7 @@
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 82,194 · Fork 13,031 · Issues 154 · Python · MIT",
+        "metrics": "★ 82,228 · Fork 13,033 · Issues 164 · Python · MIT",
         "stack": [
           "Python",
           "agent",
@@ -233,7 +233,7 @@
           "claude"
         ],
         "pros": [
-          "社区验证度极高（★ 82,194 / Fork 13,031），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 82,228 / Fork 13,033），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "文档含 12 处代码块，示例代码较完整。"
         ],
@@ -258,7 +258,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 79,108 · Fork 60,523 · Issues 61 · Python · MIT",
+        "metrics": "★ 79,228 · Fork 60,578 · Issues 64 · Python · MIT",
         "stack": [
           "Python",
           "a-stock",
@@ -267,7 +267,7 @@
           "desktop-app"
         ],
         "pros": [
-          "社区验证度极高（★ 79,108 / Fork 60,523），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 79,228 / Fork 60,578），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-28），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
@@ -280,6 +280,37 @@
           "核心标签：a-stock, ai-agent, aigc, desktop-app, electron，可按这些关键词横向对比同类项目。"
         ],
         "readmeExcerpt": "# 📈 股票智能分析系统\n\n[](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)\n[](https://arxiv.org/abs/2608.26990)\n[](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)\n[](https://opensource.org/licenses/MIT)\n[](https://www.python.org/downloads/)\n[](https://github.com/features/actions)\n[](https://hub.docker.com/r/zhulinsen/daily_stock_analysis)\n\n\n  &nbsp;\n  \n    \n      \n      \n      \n    \n  \n\n\n> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegra"
+      }
+    },
+    {
+      "id": "hn-51128500",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+      "title_en": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+      "summary": "3 赞 · 0 讨论",
+      "summary_en": "3 points · 0 comments",
+      "points": 3,
+      "comments": 0,
+      "url": "https://realdetector.ai/agents",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2026-12-31",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "3 points · 0 comments"
       }
     },
     {
@@ -350,9 +381,9 @@
       "date": "2026-12-29",
       "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
       "title_en": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-      "summary": "4 赞 · 1 讨论",
-      "summary_en": "4 points · 1 comments",
-      "points": 4,
+      "summary": "6 赞 · 1 讨论",
+      "summary_en": "6 points · 1 comments",
+      "points": 6,
       "comments": 1,
       "url": "https://github.com/Ixway-Labs/ixway",
       "conceptId": "agent",
@@ -363,7 +394,7 @@
           "Hacker News"
         ],
         "pros": [
-          "一线开发者即时分享（4 赞 / 1 评），适合早期跟踪动向。"
+          "一线开发者即时分享（6 赞 / 1 评），适合早期跟踪动向。"
         ],
         "cons": [
           "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
@@ -372,7 +403,7 @@
           "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "4 points · 1 comments"
+        "readmeExcerpt": "6 points · 1 comments"
       }
     },
     {
@@ -412,10 +443,10 @@
       "date": "2026-12-29",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "title_en": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary": "190 赞 · 49 讨论",
-      "summary_en": "190 points · 49 comments",
-      "points": 190,
-      "comments": 49,
+      "summary": "201 赞 · 60 讨论",
+      "summary_en": "201 points · 60 comments",
+      "points": 201,
+      "comments": 60,
       "url": "https://github.com/colombo-77/trapman",
       "conceptId": "agent",
       "analysis": {
@@ -425,7 +456,7 @@
           "Hacker News"
         ],
         "pros": [
-          "社区讨论热度高（190 赞 / 49 评），通常代表真实工程痛点。"
+          "社区讨论热度高（201 赞 / 60 评），通常代表真实工程痛点。"
         ],
         "cons": [
           "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
@@ -434,52 +465,79 @@
           "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "190 points · 49 comments"
+        "readmeExcerpt": "201 points · 60 comments"
       }
     },
     {
-      "id": "hn-51095705",
-      "source": "Hacker News",
-      "date": "2026-12-28",
-      "title": "Tell HN: I Am Energised",
-      "title_en": "Tell HN: I Am Energised",
-      "summary": "8 赞 · 4 讨论",
-      "summary_en": "8 points · 4 comments",
-      "points": 8,
-      "comments": 4,
-      "url": "https://news.ycombinator.com/item?id=51095705",
+      "id": "hf-2612.36047",
+      "source": "HF Daily Papers",
+      "date": "2026-12-21",
+      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "title_en": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic",
+      "summary_en": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic",
+      "url": "https://huggingface.co/papers/2612.36047",
       "conceptId": "model",
       "analysis": {
-        "metrics": "Hacker News · 主题：MODEL · 2026-12-28",
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-21",
         "stack": [
           "MODEL",
-          "Hacker News"
+          "HF Daily Papers"
         ],
         "pros": [
-          "一线开发者即时分享（8 赞 / 4 评），适合早期跟踪动向。"
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
         ],
         "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
         ],
         "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "8 points · 4 comments"
+        "readmeExcerpt": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic"
       }
     },
     {
-      "id": "hf-2612.43775",
+      "id": "hf-2612.33914",
       "source": "HF Daily Papers",
-      "date": "2026-12-26",
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "title_en": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, ",
-      "summary_en": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, ",
-      "url": "https://huggingface.co/papers/2612.43775",
+      "date": "2026-12-20",
+      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "title_en": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea",
+      "summary_en": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea",
+      "url": "https://huggingface.co/papers/2612.33914",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-20",
+        "stack": [
+          "MODEL",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea"
+      }
+    },
+    {
+      "id": "hf-2612.47693",
+      "source": "HF Daily Papers",
+      "date": "2026-12-29",
+      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "title_en": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear",
+      "summary_en": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear",
+      "url": "https://huggingface.co/papers/2612.47693",
       "conceptId": "rag",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-26",
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-29",
         "stack": [
           "RAG",
           "HF Daily Papers"
@@ -494,108 +552,21 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
         ],
-        "readmeExcerpt": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, "
+        "readmeExcerpt": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear"
       }
     },
     {
-      "id": "hf-2612.45362",
+      "id": "hf-2612.49042",
       "source": "HF Daily Papers",
-      "date": "2026-12-27",
-      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "title_en": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We in",
-      "summary_en": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We in",
-      "url": "https://huggingface.co/papers/2612.45362",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-27",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We in"
-      }
-    },
-    {
-      "id": "hf-2612.45578",
-      "source": "HF Daily Papers",
-      "date": "2026-12-27",
-      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "title_en": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first s",
-      "summary_en": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first s",
-      "url": "https://huggingface.co/papers/2612.45578",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-27",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first s"
-      }
-    },
-    {
-      "id": "hf-2606.31093",
-      "source": "HF Daily Papers",
-      "date": "2026-12-26",
-      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-      "title_en": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-      "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private ",
-      "summary_en": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private ",
-      "url": "https://huggingface.co/papers/2606.31093",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-26",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private "
-      }
-    },
-    {
-      "id": "hf-2612.46239",
-      "source": "HF Daily Papers",
-      "date": "2026-12-28",
-      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "title_en": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines",
-      "summary_en": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines",
-      "url": "https://huggingface.co/papers/2612.46239",
+      "date": "2026-12-29",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "title_en": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend",
+      "summary_en": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend",
+      "url": "https://huggingface.co/papers/2612.49042",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-28",
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-29",
         "stack": [
           "AGENT",
           "HF Daily Papers"
@@ -610,7 +581,36 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines"
+        "readmeExcerpt": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend"
+      }
+    },
+    {
+      "id": "hf-2612.29415",
+      "source": "HF Daily Papers",
+      "date": "2026-12-16",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "title_en": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged.",
+      "summary_en": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged.",
+      "url": "https://huggingface.co/papers/2612.29415",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-16",
+        "stack": [
+          "MODEL",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged."
       }
     }
   ]
