@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T00:52:29.272935+00:00",
+  "updatedAt": "2027-01-02T00:48:11.229947+00:00",
   "mode": "programmatic-analyzer",
   "count": 19,
   "items": [
     {
       "id": "gh-1024554267",
       "source": "GitHub",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "NousResearch/hermes-agent",
       "title_en": "NousResearch/hermes-agent",
       "summary": "The agent that grows with you",
@@ -14,7 +14,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 278,578 · Fork 64,044 · Issues 56,825 · Python · NOASSERTION",
+        "metrics": "★ 278,807 · Fork 64,145 · Issues 55,593 · Python · NOASSERTION",
         "stack": [
           "Python",
           "ai",
@@ -23,14 +23,14 @@
           "anthropic"
         ],
         "pros": [
-          "社区验证度极高（★ 278,578 / Fork 64,044），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
+          "社区验证度极高（★ 278,807 / Fork 64,145），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2027-01-02），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。",
           "文档含 7 处代码块，示例代码较完整。"
         ],
         "cons": [
           "未检测到明确宽松开源协议，商用前需核查仓库 LICENSE。",
-          "当前积压 56,825 个 Open Issues，部署或升级时可能遇到边界 Bug。"
+          "当前积压 55,593 个 Open Issues，部署或升级时可能遇到边界 Bug。"
         ],
         "takeaways": [
           "主要语言为 Python，建议先阅读仓库目录结构与核心入口文件。",
@@ -50,7 +50,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 131,775 · Fork 11,822 · Issues 337 · Python · MIT",
+        "metrics": "★ 132,201 · Fork 11,870 · Issues 340 · Python · MIT",
         "stack": [
           "Python",
           "agent-infrastructure",
@@ -59,7 +59,7 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 131,775 / Fork 11,822），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 132,201 / Fork 11,870），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "近期活跃维护（最近更新：2026-12-28），依赖兼容性风险较低。",
           "文档含 4 处代码块，示例代码较完整。"
@@ -77,7 +77,7 @@
     {
       "id": "gh-1201476594",
       "source": "GitHub",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "career-ops-hq/career-ops",
       "title_en": "career-ops-hq/career-ops",
       "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
@@ -85,7 +85,7 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 92,022 · Fork 16,577 · Issues 932 · JavaScript · MIT",
+        "metrics": "★ 92,269 · Fork 16,609 · Issues 1,070 · JavaScript · MIT",
         "stack": [
           "JavaScript",
           "agent-skills",
@@ -94,9 +94,9 @@
           "ats"
         ],
         "pros": [
-          "社区验证度极高（★ 92,022 / Fork 16,577），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 92,269 / Fork 16,609），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2027-01-02），依赖兼容性风险较低。",
           "文档含 9 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -112,7 +112,7 @@
     {
       "id": "gh-1140843380",
       "source": "GitHub",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "mvanhorn/last30days-skill",
       "title_en": "mvanhorn/last30days-skill",
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -120,7 +120,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 89,190 · Fork 7,959 · Issues 38 · Python · MIT",
+        "metrics": "★ 89,358 · Fork 7,985 · Issues 44 · Python · MIT",
         "stack": [
           "Python",
           "agent-skills",
@@ -129,9 +129,9 @@
           "automation"
         ],
         "pros": [
-          "社区验证度极高（★ 89,190 / Fork 7,959），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 89,358 / Fork 7,985），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -145,44 +145,9 @@
       }
     },
     {
-      "id": "gh-1113573066",
-      "source": "GitHub",
-      "date": "2026-12-31",
-      "title": "hugohe3/ppt-master",
-      "title_en": "hugohe3/ppt-master",
-      "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "summary_en": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "url": "https://github.com/hugohe3/ppt-master",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "★ 87,946 · Fork 6,744 · Issues 2 · Python · MIT",
-        "stack": [
-          "Python",
-          "ai-agent",
-          "aippt",
-          "office",
-          "powerpoint"
-        ],
-        "pros": [
-          "社区验证度极高（★ 87,946 / Fork 6,744），生态资料与踩坑案例丰富。",
-          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
-          "文档含 11 处代码块，示例代码较完整。"
-        ],
-        "cons": [
-          "README 提及 API Key / .env 配置，完整运行可能需要自行准备模型密钥与额度。"
-        ],
-        "takeaways": [
-          "主要语言为 Python，可沿 README 的 pip 命令跑通最小 Demo。",
-          "核心标签：ai-agent, aippt, office, powerpoint, powerpoint-generation，可按这些关键词横向对比同类项目。"
-        ],
-        "readmeExcerpt": "# PPT Master — AI generates native PowerPoint from any document\n\n[](https://github.com/hugohe3/ppt-master/releases)\n[](https://opensource.org/licenses/MIT)\n[](https://github.com/hugohe3/ppt-master/stargazers)\n[](https://atomgit.com/hugohe3/ppt-master)\n[](https://www.theagenticleaderboard.com/agent/?q=ppt-master)\n\n\n  \n  \n\n\nEnglish | Simplified Chinese\n\n> [!IMPORTANT]\n> **📢 Upgrade strongly recommended (`v8.x` and later):** As modern models grow steadily stronger in reasoning and visual design, ol"
-      }
-    },
-    {
       "id": "gh-1432967563",
       "source": "GitHub",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "ccch1mneyyy/dsh-Go",
       "title_en": "ccch1mneyyy/dsh-Go",
       "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -190,7 +155,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 87,353 · Fork 3,597 · Issues 2,309 · Dart · AGPL-3.0",
+        "metrics": "★ 88,777 · Fork 3,634 · Issues 2,335 · Dart · AGPL-3.0",
         "stack": [
           "Dart",
           "ai-agent",
@@ -199,8 +164,8 @@
           "coding-agent"
         ],
         "pros": [
-          "社区验证度极高（★ 87,353 / Fork 3,597），生态资料与踩坑案例丰富。",
-          "近期活跃维护（最近更新：2026-12-31），依赖兼容性风险较低。",
+          "社区验证度极高（★ 88,777 / Fork 3,634），生态资料与踩坑案例丰富。",
+          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
           "文档含 3 处代码块，示例代码较完整。"
         ],
         "cons": [
@@ -214,6 +179,41 @@
       }
     },
     {
+      "id": "gh-1113573066",
+      "source": "GitHub",
+      "date": "2027-01-01",
+      "title": "hugohe3/ppt-master",
+      "title_en": "hugohe3/ppt-master",
+      "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "summary_en": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "★ 88,049 · Fork 6,756 · Issues 2 · Python · MIT",
+        "stack": [
+          "Python",
+          "ai-agent",
+          "aippt",
+          "office",
+          "powerpoint"
+        ],
+        "pros": [
+          "社区验证度极高（★ 88,049 / Fork 6,756），生态资料与踩坑案例丰富。",
+          "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
+          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
+          "文档含 11 处代码块，示例代码较完整。"
+        ],
+        "cons": [
+          "README 提及 API Key / .env 配置，完整运行可能需要自行准备模型密钥与额度。"
+        ],
+        "takeaways": [
+          "主要语言为 Python，可沿 README 的 pip 命令跑通最小 Demo。",
+          "核心标签：ai-agent, aippt, office, powerpoint, powerpoint-generation，可按这些关键词横向对比同类项目。"
+        ],
+        "readmeExcerpt": "# PPT Master — AI generates native PowerPoint from any document\n\n[](https://github.com/hugohe3/ppt-master/releases)\n[](https://opensource.org/licenses/MIT)\n[](https://github.com/hugohe3/ppt-master/stargazers)\n[](https://atomgit.com/hugohe3/ppt-master)\n[](https://www.theagenticleaderboard.com/agent/?q=ppt-master)\n\n\n  \n  \n\n\nEnglish | Simplified Chinese\n\n> [!IMPORTANT]\n> **📢 Upgrade strongly recommended (`v8.x` and later):** As modern models grow steadily stronger in reasoning and visual design, ol"
+      }
+    },
+    {
       "id": "gh-1010681419",
       "source": "GitHub",
       "date": "2026-11-15",
@@ -224,7 +224,7 @@
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 82,228 · Fork 13,033 · Issues 164 · Python · MIT",
+        "metrics": "★ 82,246 · Fork 13,031 · Issues 174 · Python · MIT",
         "stack": [
           "Python",
           "agent",
@@ -233,7 +233,7 @@
           "claude"
         ],
         "pros": [
-          "社区验证度极高（★ 82,228 / Fork 13,033），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 82,246 / Fork 13,031），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
           "文档含 12 处代码块，示例代码较完整。"
         ],
@@ -250,7 +250,7 @@
     {
       "id": "gh-1131513930",
       "source": "GitHub",
-      "date": "2026-12-28",
+      "date": "2027-01-01",
       "title": "ZhuLinsen/daily_stock_analysis",
       "title_en": "ZhuLinsen/daily_stock_analysis",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -258,7 +258,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "conceptId": "agent",
       "analysis": {
-        "metrics": "★ 79,228 · Fork 60,578 · Issues 64 · Python · MIT",
+        "metrics": "★ 79,298 · Fork 60,609 · Issues 43 · Python · MIT",
         "stack": [
           "Python",
           "a-stock",
@@ -267,9 +267,9 @@
           "desktop-app"
         ],
         "pros": [
-          "社区验证度极高（★ 79,228 / Fork 60,578），生态资料与踩坑案例丰富。",
+          "社区验证度极高（★ 79,298 / Fork 60,609），生态资料与踩坑案例丰富。",
           "采用宽松开源协议（MIT），便于学习、二次开发与商业验证。",
-          "近期活跃维护（最近更新：2026-12-28），依赖兼容性风险较低。",
+          "近期活跃维护（最近更新：2027-01-01），依赖兼容性风险较低。",
           "提供 Docker 部署说明，环境复现成本较低。"
         ],
         "cons": [
@@ -283,14 +283,138 @@
       }
     },
     {
+      "id": "hn-51150818",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "title": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+      "title_en": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+      "summary": "5 赞 · 2 讨论",
+      "summary_en": "5 points · 2 comments",
+      "points": 5,
+      "comments": 2,
+      "url": "https://news.ycombinator.com/item?id=51150818",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2027-01-01",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（5 赞 / 2 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "5 points · 2 comments"
+      }
+    },
+    {
+      "id": "hn-51150064",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+      "title_en": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+      "summary": "6 赞 · 7 讨论",
+      "summary_en": "6 points · 7 comments",
+      "points": 6,
+      "comments": 7,
+      "url": "https://news.ycombinator.com/item?id=51150064",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2027-01-01",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（6 赞 / 7 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "6 points · 7 comments"
+      }
+    },
+    {
+      "id": "hn-51143602",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "title": "Show HN: WireOS – An X11 Homage in 2027",
+      "title_en": "Show HN: WireOS – An X11 Homage in 2027",
+      "summary": "2 赞 · 0 讨论",
+      "summary_en": "2 points · 0 comments",
+      "points": 2,
+      "comments": 0,
+      "url": "https://github.com/wireos-dev/wireos",
+      "conceptId": "model",
+      "analysis": {
+        "metrics": "Hacker News · 主题：MODEL · 2027-01-01",
+        "stack": [
+          "MODEL",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（2 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
+        ],
+        "readmeExcerpt": "2 points · 0 comments"
+      }
+    },
+    {
+      "id": "hn-51141363",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "title_en": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "summary": "17 赞 · 0 讨论",
+      "summary_en": "17 points · 0 comments",
+      "points": 17,
+      "comments": 0,
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "Hacker News · 主题：AGENT · 2027-01-01",
+        "stack": [
+          "AGENT",
+          "Hacker News"
+        ],
+        "pros": [
+          "一线开发者即时分享（17 赞 / 0 评），适合早期跟踪动向。"
+        ],
+        "cons": [
+          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
+        ],
+        "takeaways": [
+          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "17 points · 0 comments"
+      }
+    },
+    {
       "id": "hn-51128500",
       "source": "Hacker News",
       "date": "2026-12-31",
       "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
       "title_en": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
-      "summary": "3 赞 · 0 讨论",
-      "summary_en": "3 points · 0 comments",
-      "points": 3,
+      "summary": "5 赞 · 0 讨论",
+      "summary_en": "5 points · 0 comments",
+      "points": 5,
       "comments": 0,
       "url": "https://realdetector.ai/agents",
       "conceptId": "agent",
@@ -301,7 +425,7 @@
           "Hacker News"
         ],
         "pros": [
-          "一线开发者即时分享（3 赞 / 0 评），适合早期跟踪动向。"
+          "一线开发者即时分享（5 赞 / 0 评），适合早期跟踪动向。"
         ],
         "cons": [
           "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
@@ -310,7 +434,7 @@
           "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "3 points · 0 comments"
+        "readmeExcerpt": "5 points · 0 comments"
       }
     },
     {
@@ -345,225 +469,14 @@
       }
     },
     {
-      "id": "hn-51110567",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "title": "To Serve Man: It's a Cookbook",
-      "title_en": "To Serve Man: It's a Cookbook",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=51110567",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "Hacker News · 主题：MODEL · 2026-12-29",
-        "stack": [
-          "MODEL",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "1 points · 0 comments"
-      }
-    },
-    {
-      "id": "hn-51108296",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-      "title_en": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-      "summary": "6 赞 · 1 讨论",
-      "summary_en": "6 points · 1 comments",
-      "points": 6,
-      "comments": 1,
-      "url": "https://github.com/Ixway-Labs/ixway",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-29",
-        "stack": [
-          "AGENT",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（6 赞 / 1 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
-        ],
-        "readmeExcerpt": "6 points · 1 comments"
-      }
-    },
-    {
-      "id": "hn-51106859",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "title": "Show HN: Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
-      "title_en": "Show HN: Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
-      "summary": "1 赞 · 0 讨论",
-      "summary_en": "1 points · 0 comments",
-      "points": 1,
-      "comments": 0,
-      "url": "https://github.com/Hankaws/aperture",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-29",
-        "stack": [
-          "AGENT",
-          "Hacker News"
-        ],
-        "pros": [
-          "一线开发者即时分享（1 赞 / 0 评），适合早期跟踪动向。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
-        ],
-        "readmeExcerpt": "1 points · 0 comments"
-      }
-    },
-    {
-      "id": "hn-51102137",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "title_en": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary": "201 赞 · 60 讨论",
-      "summary_en": "201 points · 60 comments",
-      "points": 201,
-      "comments": 60,
-      "url": "https://github.com/colombo-77/trapman",
-      "conceptId": "agent",
-      "analysis": {
-        "metrics": "Hacker News · 主题：AGENT · 2026-12-29",
-        "stack": [
-          "AGENT",
-          "Hacker News"
-        ],
-        "pros": [
-          "社区讨论热度高（201 赞 / 60 评），通常代表真实工程痛点。"
-        ],
-        "cons": [
-          "HN 讨论偏观点与早期原型，上线前需回到原帖核实实测基准与成本。"
-        ],
-        "takeaways": [
-          "重点阅读评论区质疑点，这些往往正是做成产品的避坑清单。",
-          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
-        ],
-        "readmeExcerpt": "201 points · 60 comments"
-      }
-    },
-    {
-      "id": "hf-2612.36047",
-      "source": "HF Daily Papers",
-      "date": "2026-12-21",
-      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-      "title_en": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-      "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic",
-      "summary_en": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic",
-      "url": "https://huggingface.co/papers/2612.36047",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-21",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic"
-      }
-    },
-    {
-      "id": "hf-2612.33914",
-      "source": "HF Daily Papers",
-      "date": "2026-12-20",
-      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-      "title_en": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-      "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea",
-      "summary_en": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea",
-      "url": "https://huggingface.co/papers/2612.33914",
-      "conceptId": "model",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-20",
-        "stack": [
-          "MODEL",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
-        ],
-        "readmeExcerpt": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea"
-      }
-    },
-    {
-      "id": "hf-2612.47693",
+      "id": "hf-2612.49288",
       "source": "HF Daily Papers",
       "date": "2026-12-29",
-      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "title_en": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear",
-      "summary_en": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear",
-      "url": "https://huggingface.co/papers/2612.47693",
-      "conceptId": "rag",
-      "analysis": {
-        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-29",
-        "stack": [
-          "RAG",
-          "HF Daily Papers"
-        ],
-        "pros": [
-          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
-        ],
-        "cons": [
-          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
-        ],
-        "takeaways": [
-          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
-          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
-        ],
-        "readmeExcerpt": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear"
-      }
-    },
-    {
-      "id": "hf-2612.49042",
-      "source": "HF Daily Papers",
-      "date": "2026-12-29",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "title_en": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend",
-      "summary_en": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend",
-      "url": "https://huggingface.co/papers/2612.49042",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "title_en": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and contin",
+      "summary_en": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and contin",
+      "url": "https://huggingface.co/papers/2612.49288",
       "conceptId": "agent",
       "analysis": {
         "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-29",
@@ -581,21 +494,79 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
         ],
-        "readmeExcerpt": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend"
+        "readmeExcerpt": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and contin"
       }
     },
     {
-      "id": "hf-2612.29415",
+      "id": "hf-2612.41929",
       "source": "HF Daily Papers",
-      "date": "2026-12-16",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "title_en": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged.",
-      "summary_en": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged.",
-      "url": "https://huggingface.co/papers/2612.29415",
+      "date": "2026-12-24",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "title_en": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field c",
+      "summary_en": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field c",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "conceptId": "rag",
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-24",
+        "stack": [
+          "RAG",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
+        ],
+        "readmeExcerpt": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field c"
+      }
+    },
+    {
+      "id": "hf-2612.48018",
+      "source": "HF Daily Papers",
+      "date": "2026-12-29",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "title_en": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrievi",
+      "summary_en": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrievi",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "conceptId": "rag",
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：RAG · 2026-12-29",
+        "stack": [
+          "RAG",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "重点看它的切片策略、引用标注方式以及无答案时的拒答机制。"
+        ],
+        "readmeExcerpt": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrievi"
+      }
+    },
+    {
+      "id": "hf-2612.49973",
+      "source": "HF Daily Papers",
+      "date": "2026-12-30",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "title_en": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tas",
+      "summary_en": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tas",
+      "url": "https://huggingface.co/papers/2612.49973",
       "conceptId": "model",
       "analysis": {
-        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-16",
+        "metrics": "HF Daily Papers · 主题：MODEL · 2026-12-30",
         "stack": [
           "MODEL",
           "HF Daily Papers"
@@ -610,7 +581,36 @@
           "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
           "评估在你的场景里是否真的需要旗舰模型，还是轻量模型即可达标。"
         ],
-        "readmeExcerpt": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged."
+        "readmeExcerpt": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tas"
+      }
+    },
+    {
+      "id": "hf-2612.39189",
+      "source": "HF Daily Papers",
+      "date": "2026-12-22",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "title_en": "MetaEnv: Learning to Build an Agent-Native World",
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic Wor",
+      "summary_en": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic Wor",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "conceptId": "agent",
+      "analysis": {
+        "metrics": "HF Daily Papers · 主题：AGENT · 2026-12-22",
+        "stack": [
+          "AGENT",
+          "HF Daily Papers"
+        ],
+        "pros": [
+          "具备一手研究来源与方法细节，适合理解技术边界与新范式。"
+        ],
+        "cons": [
+          "学术论文通常缺少工程化封装与线上稳定性数据，小白直接复现门槛较高。"
+        ],
+        "takeaways": [
+          "跳过复杂公式，优先提取“解决了什么旧问题 + 基准提升了多少 + 是否有开源代码”。",
+          "可拆解其“规划→工具调用→校验失败重试”的循环边界。"
+        ],
+        "readmeExcerpt": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic Wor"
       }
     }
   ]
